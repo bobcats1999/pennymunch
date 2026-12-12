@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PennyMunch</title>
+  <meta name="description" content="Privacy Policy for PennyMunch iOS App. Privacy-first, local storage, optional iCloud sync, zero third-party tracking." />
+  <style>
+    :root {
+      --bg: #fffdf6;
+      --card: #ffffff;
+      --mint: #d8ffb5;
+      --gold: #fff1a8;
+      --pink: #ff74b5;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #18181b;
+      --shadow: 4px 4px 0 #18181b;
+      --soft-tile: #f6f4ec;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12111d;
+        --card: #1c1b2e;
+        --mint: #243b2a;
+        --gold: #332c19;
+        --pink: #ff74b5;
+        --ink: #f6f3ea;
+        --muted: #a8a4c2;
+        --border: #383654;
+        --shadow: 4px 4px 0 #090810;
+        --soft-tile: #25233b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background-color: var(--mint);
+      border: 2.5px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .effective-date {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .intro {
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    @media (min-width: 560px) {
+      .summary-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .summary-tile {
+      background-color: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .summary-tile span {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 4px;
+    }
+
+    .policy-card {
+      background-color: var(--card);
+      border: 2.5px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+    }
+
+    section {
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 1.5px dashed var(--border);
+    }
+
+    section:last-of-type {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background-color: var(--gold);
+      border: 1.5px solid var(--border);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    li {
+      background-color: var(--soft-tile);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+    }
+
+    li strong {
+      display: inline;
+    }
+
+    .contact-box {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: var(--pink);
+      color: #18181b;
+      border: 2px solid #18181b;
+      border-radius: 12px;
+      box-shadow: 3px 3px 0 #18181b;
+      padding: 10px 18px;
+      font-weight: 800;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.1s ease;
+    }
+
+    .contact-box:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #18181b;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--ink);
+      font-weight: 600;
+      text-underline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand-pill">🪙 PennyMunch</div>
+      <h1>Privacy Policy</h1>
+      <p class="effective-date">Effective Date: December 11, 2026</p>
+      <p class="intro">
+        PennyMunch ("we," "our," or "us") is built with a privacy-first philosophy. We believe your saving habits and financial goals belong solely to you. This Privacy Policy explains how PennyMunch handles your information when you use our iOS application.
+      </p>
+      <div class="summary-grid" aria-label="Privacy highlights">
+        <div class="summary-tile"><span>📱</span>Local-First</div>
+        <div class="summary-tile"><span>☁️</span>Private iCloud</div>
+        <div class="summary-tile"><span>🚫</span>Zero Tracking</div>
+        <div class="summary-tile"><span>🔒</span>Apple Billing</div>
+      </div>
+    </header>
+
+    <article class="policy-card">
+      <section>
+        <h2><span class="num-badge">1</span>Information We Do Not Collect</h2>
+        <p>
+          We do not require account registration, and we do not collect, store, or transmit your personal information (such as your name, email address, phone number, or bank details) to any external servers owned by us.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">2</span>Local Storage &amp; Optional iCloud Sync</h2>
+        <ul>
+          <li>
+            <strong>On-Device Storage:</strong> All data you enter in PennyMunch—including your hourly wage, saving entries, Dream goals, Freezer items, and preferences—is stored locally on your device.
+          </li>
+          <li>
+            <strong>iCloud Sync (Optional / Pro):</strong> If you enable iCloud Sync, your app data is synced privately via Apple CloudKit to your personal iCloud account. We do not have access to your iCloud data. Apple's handling of iCloud data is governed by Apple's Privacy Policy.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">3</span>Photo Library &amp; Screenshot Scanning</h2>
+        <p>
+          When you choose a screenshot to extract an item's title and price, image processing is performed locally on your device using Apple's on-device Vision framework. Your images are never uploaded to our servers, shared with third parties, or stored outside your device.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">4</span>Subscriptions &amp; In-App Purchases</h2>
+        <p>
+          PennyMunch Pro subscriptions and lifetime purchases are processed exclusively by Apple through the App Store. We do not collect or have access to your payment or billing details. Subscription management and cancellation are handled through your Apple ID Account Settings.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">5</span>Local Notifications</h2>
+        <p>
+          If you opt in to reminders (such as Freezer cooldown alerts, trial reminders, or evening check-ins), these are scheduled locally on your device. You can disable notifications at any time in your iOS Settings or inside the app.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">6</span>Third-Party Tracking &amp; Analytics</h2>
+        <p>
+          PennyMunch contains <strong>no third-party advertising SDKs</strong>, performs <strong>no cross-app tracking</strong>, and <strong>never sells or shares</strong> your data with third parties.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">7</span>Your Control Over Your Data</h2>
+        <p>
+          Because your data stays on your device (and optionally your personal iCloud), you remain in full control. You can edit or delete individual entries at any time, export your data (with Pro), or permanently erase all local data by deleting the app.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">8</span>Children's Privacy</h2>
+        <p>
+          PennyMunch does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">9</span>Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time if we add new features. Any updates will be posted on this page with an updated effective date.
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="num-badge">10</span>Contact Us</h2>
+        <p>If you have any questions about this Privacy Policy, please contact us at:</p>
+        <a class="contact-box" href="mailto:your-email@example.com">your-email@example.com</a>
+      </section>
+    </article>
+
+    <footer>
+      <p>
+        &copy; 2026 PennyMunch &middot;
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener noreferrer">Terms of Use (Apple Standard EULA)</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
