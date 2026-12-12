@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — PennyMunch</title>
+  <meta name="description" content="Support and frequently asked questions for the PennyMunch iOS app." />
+  <style>
+    :root {
+      --bg: #fffdf6;
+      --card: #ffffff;
+      --mint: #d8ffb5;
+      --gold: #fff1a8;
+      --pink: #ff74b5;
+      --ink: #18181b;
+      --muted: #52525b;
+      --border: #18181b;
+      --shadow: 4px 4px 0 #18181b;
+      --soft-tile: #f6f4ec;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12111d;
+        --card: #1c1b2e;
+        --mint: #243b2a;
+        --gold: #332c19;
+        --pink: #ff74b5;
+        --ink: #f6f3ea;
+        --muted: #a8a4c2;
+        --border: #383654;
+        --shadow: 4px 4px 0 #090810;
+        --soft-tile: #25233b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background-color: var(--mint);
+      border: 2.5px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+    }
+
+    .brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: 30px;
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .effective-date {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 16px;
+    }
+
+    .intro {
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+
+    .summary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    @media (min-width: 560px) {
+      .summary-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .summary-tile {
+      background-color: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .summary-tile span {
+      display: block;
+      font-size: 18px;
+      margin-bottom: 4px;
+    }
+
+    .policy-card {
+      background-color: var(--card);
+      border: 2.5px solid var(--border);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+      padding: 28px 24px;
+    }
+
+    section {
+      padding-bottom: 22px;
+      margin-bottom: 22px;
+      border-bottom: 1.5px dashed var(--border);
+    }
+
+    section:last-of-type {
+      padding-bottom: 0;
+      margin-bottom: 0;
+      border-bottom: none;
+    }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .num-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 8px;
+      background-color: var(--gold);
+      border: 1.5px solid var(--border);
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      list-style: none;
+      margin-top: 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    li {
+      background-color: var(--soft-tile);
+      border-radius: 12px;
+      padding: 12px 14px;
+      font-size: 14.5px;
+    }
+
+    li strong {
+      display: inline;
+    }
+
+    .contact-box {
+      display: inline-block;
+      margin-top: 8px;
+      background-color: var(--pink);
+      color: #18181b;
+      border: 2px solid #18181b;
+      border-radius: 12px;
+      box-shadow: 3px 3px 0 #18181b;
+      padding: 10px 18px;
+      font-weight: 800;
+      font-size: 15px;
+      text-decoration: none;
+      transition: transform 0.1s ease;
+    }
+
+    .contact-box:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 1px 0 #18181b;
+    }
+
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    footer a {
+      color: var(--ink);
+      font-weight: 600;
+      text-underline-offset: 3px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="brand-pill">🪙 PennyMunch</div>
+      <h1>Support</h1>
+      <p class="intro">Questions, bugs, or ideas? Email us and we will get back to you. Including your iOS version and what you were doing when the problem happened helps us fix it faster.</p>
+      <a class="contact-box" href="mailto:wobuaiqiban@icloud.com?subject=PennyMunch%20Support">wobuaiqiban@icloud.com</a>
+    </header>
+    <article class="policy-card">
+      <section>
+        <h2><span class="num-badge">1</span>How do I restore my purchase?</h2>
+        <p>Make sure you are signed in with the same Apple ID you used to buy PennyMunch Pro, then use the Restore Purchases option in the app's Settings. Purchases are processed by Apple, so we cannot look up or transfer them ourselves.</p>
+      </section>
+      <section>
+        <h2><span class="num-badge">2</span>How do I cancel my subscription?</h2>
+        <p>Subscriptions are managed by Apple. On your iPhone, open Settings, tap your name, then Subscriptions, choose PennyMunch, and cancel there. Deleting the app does not cancel a subscription.</p>
+      </section>
+      <section>
+        <h2><span class="num-badge">3</span>Where is my data stored?</h2>
+        <p>Your entries, goals, and preferences are stored on your device. If you enable iCloud Sync, they also sync privately through your own iCloud account. We do not run servers that hold your data, so we cannot recover it for you — keep iCloud Sync on if you want a backup across devices.</p>
+      </section>
+      <section>
+        <h2><span class="num-badge">4</span>How do I delete my data?</h2>
+        <p>You can delete individual entries inside the app at any time. Deleting the app permanently erases its local data. If you used iCloud Sync, you can also remove PennyMunch data from your iCloud storage in iOS Settings.</p>
+      </section>
+      <section>
+        <h2><span class="num-badge">5</span>The screenshot scan read the wrong price. What can I do?</h2>
+        <p>Screenshot scanning runs on your device and can occasionally misread small or stylized text. You can always edit the title and price before saving. If a particular kind of screenshot keeps failing, email us an example (with anything private cropped out) and we will look into it.</p>
+      </section>
+      <section>
+        <h2><span class="num-badge">6</span>Privacy</h2>
+        <p>PennyMunch has no third-party advertising, no cross-app tracking, and no account registration. See our <a href="privacy.html">Privacy Policy</a> for the details.</p>
+      </section>
+    </article>
+    <footer><p>&copy; 2026 PennyMunch</p></footer>
+  </main>
+</body>
+</html>
