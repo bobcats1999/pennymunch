@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Work Hours Calculator: What Does It Cost in Hours of Your Life?</title>
+<meta name="description" content="Convert any price into hours of work. Enter the price and your take-home pay to see how much of your life an impulse buy really costs — then freeze it for 72 hours.">
+<link rel="canonical" href="https://pennymunch.app/work-hours-calculator/">
+<meta property="og:title" content="Work Hours Calculator — Pennymunch">
+<meta property="og:description" content="A $180 jacket isn't $180. It's 7.2 hours of your life. Check before you buy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pennymunch.app/work-hours-calculator/">
+<meta property="og:image" content="https://pennymunch.app/assets/munchy-boss.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="wrap">
+<header><nav>
+<a class="logo" href="/">👛 Penny<span>munch</span></a>
+<div class="links">
+<a href="/no-buy-january/">No Buy January</a>
+<a href="/work-hours-calculator/">Work Hours Calculator</a>
+<a href="/support.html">Support</a>
+</div>
+</nav></header>
+
+<h1>What does it cost in hours of your life?</h1>
+<p class="lede">Prices lie by omission. A $180 jacket sounds like money; 7.2 hours of work sounds like Tuesday. Convert before you decide.</p>
+
+<label for="price">Price of the thing ($)</label>
+<input type="number" id="price" inputmode="decimal" min="0" step="any" value="180">
+
+<label for="hourly">Your take-home pay per hour ($)</label>
+<input type="number" id="hourly" inputmode="decimal" min="0" step="any" value="25">
+<p style="font-size:14px">Not sure? Monthly take-home ÷ 173 ≈ hourly. $4,300 a month is about $25 an hour.</p>
+
+<div class="result" aria-live="polite">
+<div class="big-num" id="hours">7.2 hours</div>
+<p id="verdict">That's nearly a full workday for one jacket.</p>
+</div>
+
+<h2>Then freeze it for 72 hours</h2>
+<p>Knowing the cost slows the urge down; waiting kills most of it. Impulse buys feel urgent because the feeling is new, not because the item is needed. Write it down, wait three days, and check whether you still want to trade those hours. If yes, buy it as a plan. If no, log it as money kept.</p>
+
+<h2>Why this works</h2>
+<p>Money is abstract — a number on a screen that refills every payday. Time isn't. Converting a price into work hours reconnects the purchase to the only resource you can't earn back, which is why "how many hours is this?" beats "can I afford this?" as a question. Affording it was never the real test.</p>
+<p>Pennymunch does this conversion inside the app, next to a 72-hour freeze button and a running total of money you didn't spend. Coming to iOS in January 2027.</p>
+
+<div class="cta-row">
+<a class="btn" href="/no-buy-january/">Try No Buy January</a>
+<a class="btn ghost" href="/">Meet Pennymunch</a>
+</div>
+
+<footer>
+<div class="links">
+<a href="/">Home</a>
+<a href="/no-buy-january/">No Buy January</a>
+<a href="/support.html">Support</a>
+<a href="/privacy.html">Privacy</a>
+</div>
+<p>© 2026 Pennymunch. He eats the money you don't spend. 👛</p>
+</footer>
+</div>
+<script>
+(function(){
+  var price=document.getElementById('price'),hourly=document.getElementById('hourly'),
+      hours=document.getElementById('hours'),verdict=document.getElementById('verdict');
+  function fmt(n){return n>=100?Math.round(n).toLocaleString('en-US'):n.toFixed(1).replace(/\.0$/,'')}
+  function update(){
+    var p=parseFloat(price.value),h=parseFloat(hourly.value);
+    if(!(p>0)||!(h>0)){hours.textContent='—';verdict.textContent='Enter a price and your hourly take-home pay.';return}
+    var hrs=p/h,days=hrs/8;
+    hours.textContent=fmt(hrs)+' hours';
+    var line;
+    if(hrs<1)line='Under an hour of work. Still worth a 72-hour freeze if it was an impulse.';
+    else if(hrs<4)line='About half a workday of your life for this.';
+    else if(hrs<8)line='Nearly a full workday for this one purchase.';
+    else if(hrs<40)line='That is '+fmt(days)+' full workdays. Freeze it for 72 hours first.';
+    else line='That is '+fmt(days)+' workdays — over a week of your working life. Definitely freeze it first.';
+    verdict.textContent=line;
+  }
+  price.addEventListener('input',update);
+  hourly.addEventListener('input',update);
+  update();
+})();
+</script>
+</body>
+</html>
