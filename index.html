@@ -1,82 +1,1333 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pennymunch: No Buy — Money You Didn't Spend</title>
-<meta name="description" content="Pennymunch turns every skipped purchase into money kept. Log saving wins, freeze impulse buys for 72 hours, see prices in work hours. Zero shame.">
-<link rel="canonical" href="https://pennymunch.app/">
-<meta property="og:title" content="Pennymunch: No Buy — Money You Didn't Spend">
-<meta property="og:description" content="He eats the money you don't spend. Log wins, freeze impulse buys, zero shame.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://pennymunch.app/">
-<meta property="og:image" content="https://pennymunch.app/assets/munchy-boss.png">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#fff8ea">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="/style.css">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"MobileApplication","name":"Pennymunch: No Buy","operatingSystem":"iOS","applicationCategory":"FinanceApplication","description":"No-buy app that tracks money you didn't spend, freezes impulse purchases, and converts prices into hours of work.","url":"https://pennymunch.app/"}
-</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PennyMunch — No-Buy &amp; No-Spend Challenge App for iOS</title>
+  <meta name="description" content="Stop impulse buying without shame. 72-hour Impulse Freezer, work-hours price converter, and pixel wallet pet Munchy for your 2027 No-Spend Challenge." />
+  <link rel="canonical" href="https://pennymunch.app/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#fffdf6" />
+
+  <!-- Open Graph / Social SEO -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pennymunch.app/" />
+  <meta property="og:title" content="PennyMunch — No-Buy &amp; Impulse Buying App for iOS" />
+  <meta property="og:description" content="Stop impulse buying without shame. 72-hour Impulse Freezer, work-hours price converter, and pixel wallet pet Munchy for your 2027 No-Spend Challenge." />
+  <meta property="og:site_name" content="PennyMunch" />
+  <meta property="og:image" content="https://pennymunch.app/assets/munchy-boss.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PennyMunch — No-Buy &amp; Impulse Buying App for iOS" />
+  <meta name="twitter:image" content="https://pennymunch.app/assets/munchy-boss.png" />
+  <meta name="twitter:description" content="Turn skipped impulse buys into work hours reclaimed and funded dreams. Feed your 16-bit pixel wallet pet Munchy on iOS." />
+
+  <!-- Google Fonts: Inter + Space Grotesk for crisp Neo-Brutalist headings -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            cream: '#fffdf6',
+            soft: '#fff8e9',
+            mint: '#d8ffb5',
+            gold: '#fff1a8',
+            coingold: '#f7c631',
+            coral: '#ffe5dc',
+            ink: '#171a16',
+            hotpink: '#ff74b5',
+            ice: '#dff4ff',
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- JSON-LD Schema 1: SoftwareApplication -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "PennyMunch",
+    "operatingSystem": "iOS 17.0 or later",
+    "applicationCategory": "FinanceApplication",
+    "description": "Stop impulse buying without shame. Use the 72-hour Impulse Freezer, work-hours price converter, and 16-bit pixel wallet pet Munchy to crush your 2027 No-Buy Challenge on iOS.",
+    "url": "https://pennymunch.app/",
+    "offers": [
+      {
+        "@type": "Offer",
+        "name": "Free Forever",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "PennyMunch Pro Annual (7-Day Free Trial)",
+        "price": "29.99",
+        "priceCurrency": "USD"
+      },
+      {
+        "@type": "Offer",
+        "name": "PennyMunch Pro Lifetime",
+        "price": "49.99",
+        "priceCurrency": "USD"
+      }
+    ],
+    "featureList": [
+      "72-Hour Impulse Freezer with automatic tiered cooldowns",
+      "Work-Hours Price Converter",
+      "16-bit Pixel Wallet Pet Munchy",
+      "Interactive iOS Home Screen & Lock Screen Widgets",
+      "On-device Apple Vision OCR screenshot price scanning",
+      "Zero bank account linking & optional encrypted iCloud sync"
+    ]
+  }
+  </script>
+
+  <!-- JSON-LD Schema 2: FAQPage (Matches on-page FAQ verbatim) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does PennyMunch help stop impulse buying?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PennyMunch interrupts the impulse-buying loop in two ways: first, it translates every price tag into real hours of your life based on your take-home hourly wage; second, it gives you a 2-second dopamine reward by letting you feed the money you did not spend to Munchy, your 16-bit pixel wallet pet, while pushing your Dream goal bar forward."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the 72-hour rule in shopping, and how does the Freezer automate it?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The 72-hour rule in shopping means waiting three full days before buying any non-essential item so the emotional urge fades. PennyMunch's Impulse Freezer automates this with smart 1-to-7-day cooldowns based on price, sends a gentle reminder when an item thaws, and lets you bury skipped impulses in your Impulse Graveyard."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use PennyMunch for a No-Buy January, No-Spend Challenge, or Low-Buy Year?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. PennyMunch is built specifically for No-Buy January sprints, 30-day No-Spend Challenges, and sustainable Low-Buy Years. You can log daily wins in 2 seconds, track your mindful streak on a visual heatmap calendar, and review slip-ups with zero shame."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I have to link my bank account or credit cards?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. PennyMunch is 100% bank-free and privacy-first. There is no Plaid integration, no account login wall, and no bank credentials required. All data stays locally on your iPhone with optional encrypted iCloud sync for Pro users."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is PennyMunch free, and how does the 7-day Pro trial work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "PennyMunch includes a generous Free Forever tier with 2-second win logging, up to 4 Freezer slots, 1 Dream goal, and 3 free screenshot scans per month. If you upgrade to Pro Annual ($29.99/year), you get a 7-day free trial with a friendly Day-5 reminder before billing starts—or you can choose the $49.99 one-time Lifetime option with zero subscriptions."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Why does a pixel pet work better than a normal budgeting spreadsheet (especially for ADHD)?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Traditional budgeting apps punish you after you overspend, which triggers avoidance and guilt. For ADHD and dopamine spenders, PennyMunch replaces the shopping rush with immediate visual feedback: Munchy evolves as you save, celebrates every skipped impulse with pixel coins, and lives right on your iPhone Home Screen widget."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --cream: #fffdf6;
+      --soft: #fff8e9;
+      --mint: #d8ffb5;
+      --gold: #fff1a8;
+      --coingold: #f7c631;
+      --coral: #ffe5dc;
+      --ink: #171a16;
+      --hotpink: #ff74b5;
+      --ice: #dff4ff;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Strict Neo-Brutalism Top-Level Cards & Buttons */
+    .nb-card {
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 20px;
+    }
+
+    .nb-card-sm {
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      border-radius: 16px;
+    }
+
+    /* Inner sub-modules: flat, zero hard shadow */
+    .nb-sub {
+      border: 1.5px solid rgba(23, 26, 22, 0.16);
+      border-radius: 14px;
+      box-shadow: none;
+    }
+
+    /* Primary CTA: STRICTLY Hot Pink */
+    .nb-btn-primary {
+      background-color: var(--hotpink);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-primary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .nb-btn-primary:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* Secondary Buttons */
+    .nb-btn-secondary {
+      background-color: #ffffff;
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 700;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-secondary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .nb-btn-secondary:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    .nb-btn-ice {
+      background-color: var(--ice);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-ice:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .nb-btn-ice:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* Pixel Mascot Idle Bobbing & Tap Hop */
+    @keyframes munchyBob {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(1.5deg); }
+    }
+
+    @keyframes munchyHop {
+      0% { transform: scale(1) translateY(0); }
+      35% { transform: scale(1.12, 0.92) translateY(-14px) rotate(-3deg); }
+      70% { transform: scale(0.96, 1.05) translateY(0); }
+      100% { transform: scale(1) translateY(0); }
+    }
+
+    .munchy-bob {
+      animation: munchyBob 2.8s ease-in-out infinite;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .munchy-hop {
+      animation: munchyHop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    }
+
+    /* Coin Burst Animation */
+    @keyframes coinFly {
+      0% {
+        opacity: 1;
+        transform: translate(0, 0) scale(0.6) rotate(0deg);
+      }
+      100% {
+        opacity: 0;
+        transform: translate(var(--tx), var(--ty)) scale(1.15) rotate(220deg);
+      }
+    }
+
+    .coin-particle {
+      position: absolute;
+      pointer-events: none;
+      z-index: 40;
+      animation: coinFly 0.85s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    /* Speech Bubble */
+    .speech-bubble {
+      position: absolute;
+      bottom: calc(100% + 8px);
+      right: 0;
+      width: max-content;
+      max-width: 210px;
+      background: #ffffff;
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      border-radius: 14px;
+      padding: 8px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      line-height: 1.3;
+      z-index: 50;
+      opacity: 0;
+      transform: translateY(6px) scale(0.95);
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+    }
+
+    .speech-bubble.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .speech-bubble::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      right: 22px;
+      width: 12px;
+      height: 12px;
+      background: #ffffff;
+      border-right: 2.5px solid var(--ink);
+      border-bottom: 2.5px solid var(--ink);
+      transform: rotate(45deg);
+    }
+
+    /* Accordion smooth open */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.24s ease;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+      min-height: 0;
+      padding-bottom: 1.75rem;
+    }
+    .faq-content {
+      min-height: 0;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Preset Pill active state */
+    .preset-pill {
+      border: 1.5px solid rgba(23, 26, 22, 0.22);
+      background: #ffffff;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+      cursor: pointer;
+    }
+    .preset-pill:hover {
+      border-color: var(--ink);
+      background: var(--gold);
+    }
+    .preset-pill.active {
+      border: 2px solid var(--ink);
+      background: var(--gold);
+      font-weight: 800;
+    }
+
+    /* Subtle dot pattern for hero showcase */
+    .pixel-dots {
+      background-image: radial-gradient(rgba(23, 26, 22, 0.12) 1.5px, transparent 1.5px);
+      background-size: 16px 16px;
+    }
+  </style>
 </head>
-<body>
-<div class="wrap">
-<header><nav>
-<a class="logo" href="/">👛 Penny<span>munch</span></a>
-<div class="links">
-<a href="/no-buy-january/">No Buy January</a>
-<a href="/work-hours-calculator/">Work Hours Calculator</a>
-<a href="/support.html">Support</a>
-</div>
-</nav></header>
+<body class="antialiased pb-20 md:pb-0">
 
-<section class="hero">
-<div>
-<h1>Money you<br>didn't spend.</h1>
-<p class="lede">Every coffee you make at home, every sale you walk past, every cart you close — Pennymunch counts it, and Munchy eats it. Zero shame. Just wins.</p>
-<div class="cta-row">
-<a class="btn" href="/no-buy-january/">Start No Buy January</a>
-<a class="btn ghost" href="/work-hours-calculator/">What does it cost in work hours?</a>
-</div>
-<p style="font-size:14px;margin-top:16px">Coming to iOS in January 2027.</p>
-</div>
-<img src="/assets/munchy-boss.png" alt="Munchy, the Pennymunch wallet mascot in boss form with gold chain and sunglasses" width="300" height="300">
-</section>
+  <!-- ==================== 1. STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-sm border-b-2 border-ink">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Logo -->
+      <a href="#" class="flex items-center gap-2.5 group" aria-label="PennyMunch Home">
+        <div class="w-9 h-9 rounded-xl bg-mint border-2 border-ink flex items-center justify-center shadow-[2px_2px_0_#171a16] group-hover:-translate-y-0.5 transition-transform">
+          <img src="/assets/character/welcome.png" alt="Munchy, the Pennymunch pixel wallet mascot" width="28" height="28" class="w-7 h-7 object-contain" />
+        </div>
+        <span class="font-black text-xl tracking-tight text-ink">PennyMunch</span>
+      </a>
 
-<h2>How it works</h2>
-<div class="cards">
-<div class="card"><div class="icon">🪙</div><h3>Log a win in seconds</h3><p>Skipped the $6.50 coffee? Log it. Munchy eats the coin and your kept-money total grows. Small wins, counted properly, stop feeling small.</p></div>
-<div class="card"><div class="icon">🧊</div><h3>Freeze impulse buys</h3><p>Want something right now? Freeze it for 72 hours. Most urges don't survive three days — and the ones that do become planned purchases, not regrets.</p></div>
-<div class="card"><div class="icon">⏰</div><h3>Prices in work hours</h3><p>A $180 jacket isn't $180. At $25 an hour it's 7.2 hours of your life. Pennymunch shows you that number before you decide.</p></div>
-</div>
+      <!-- Center Nav Links (Desktop) -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-ink/80" aria-label="Main Navigation">
+        <a href="#calculator" class="hover:text-ink transition-colors">Work-Hours Tool</a>
+        <a href="#how-it-works" class="hover:text-ink transition-colors">How It Works</a>
+        <a href="#no-buy-guide" class="hover:text-ink transition-colors">No-Buy 2027 Guide</a>
+        <a href="#pricing" class="hover:text-ink transition-colors">Pricing</a>
+        <a href="#faq" class="hover:text-ink transition-colors">FAQ</a>
+      </nav>
 
-<h2>Same coffee. Two wallets.</h2>
-<p>Buying a $6.50 coffee every day costs about $2,373 a year. Making it at home for $0.80 costs $292. The difference — over $2,000 — is invisible if nobody counts it. Pennymunch counts it, one win at a time, until the wallet that said no is the one wearing the gold chain.</p>
+      <!-- Right Primary CTA (Hot Pink) -->
+      <button type="button" onclick="openAppStoreModal('navbar')" class="nb-btn-primary px-4 py-2 text-sm flex items-center gap-2">
+        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-.115 1.85-1 2.97 1.07.08 2.16-.53 2.82-1.34z"/></svg>
+        <span>Download on iOS</span>
+      </button>
+    </div>
+  </header>
 
-<h2>No shame, ever</h2>
-<p>Slipped and bought the thing? Munchy shrugs. No sad faces, no broken streaks, no guilt trips. A no-buy habit that punishes you is a habit you quit by January 10th. Pennymunch only ever counts what you kept.</p>
+  <main>
+    <!-- ==================== 2. ABOVE-THE-FOLD HERO SECTION ==================== -->
+    <section class="relative pt-10 pb-16 sm:pt-14 sm:pb-24 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Hero Left Column -->
+        <div class="lg:col-span-7 space-y-6">
+          <!-- Neutral Eyebrow Pill (Never Pink) -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-soft border-2 border-ink text-xs font-extrabold tracking-wide uppercase text-ink">
+            <span class="w-2 h-2 rounded-full bg-ink"></span>
+            iOS Anti-Impulse &amp; No-Buy App · No Bank Link Needed
+          </div>
 
-<h2>Questions</h2>
-<div class="faq">
-<details><summary>What is a no-buy app?</summary><p>An app that helps you not buy things: it tracks the money you kept by skipping purchases, and gives impulse buys a cooling-off period before you decide. Pennymunch does both, with Munchy the wallet eating every coin you save.</p></details>
-<details><summary>How is this different from a budgeting app?</summary><p>Budgeting apps count money after it leaves. Pennymunch counts money that never left — the wins are invisible in your bank statement, so the app makes them visible and adds them up.</p></details>
-<details><summary>When does Pennymunch launch?</summary><p>January 2027 on iOS, in time for No Buy January. Meanwhile, the <a href="/no-buy-january/">free 31-day tracker</a> and <a href="/work-hours-calculator/">work hours calculator</a> on this site work right now.</p></details>
-</div>
+          <!-- Strictly ONE H1 -->
+          <h1 class="text-4xl sm:text-5xl lg:text-[54px] font-black tracking-tight leading-[1.08] text-ink">
+            Stop Impulse Buying. Feed Your Pixel Wallet Instead.
+          </h1>
 
-<div class="cta-row">
-<a class="btn" href="/no-buy-january/">Plan your No Buy January</a>
-</div>
+          <p class="text-lg sm:text-xl text-ink/80 leading-relaxed max-w-xl">
+            Turn skipped purchases, the <strong>72-hour rule</strong>, and your <strong>No-Buy Challenge</strong> into real work hours reclaimed and funded dreams—with zero guilt and zero bank linking.
+          </p>
 
-<footer>
-<div class="links">
-<a href="/no-buy-january/">No Buy January</a>
-<a href="/work-hours-calculator/">Work Hours Calculator</a>
-<a href="/support.html">Support</a>
-<a href="/privacy.html">Privacy</a>
-</div>
-<p>© 2026 Pennymunch. He eats the money you don't spend. 👛</p>
-</footer>
-</div>
+          <!-- CTA Row -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
+            <button type="button" onclick="openAppStoreModal('hero')" class="nb-btn-primary px-6 py-4 text-base flex items-center justify-center gap-2.5">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.85-1 2.97 1.07.08 2.16-.53 2.82-1.34z"/></svg>
+              <span>Download Free on the App Store</span>
+            </button>
+
+            <a href="#calculator" class="nb-btn-secondary px-5 py-4 text-base text-center">
+              Try Free 72-Hour Calculator ↓
+            </a>
+          </div>
+          <p class="text-xs font-semibold text-ink/60">
+            iOS 17+ · Privacy-First · 7-Day Free Pro Trial (No surprise billing)
+          </p>
+
+          <!-- Compact Trust Strip -->
+          <div class="pt-3 flex flex-wrap items-center gap-3 text-xs sm:text-sm font-bold text-ink">
+            <span class="px-3 py-1.5 rounded-xl bg-soft nb-sub">🔒 Zero Bank Linking</span>
+            <span class="px-3 py-1.5 rounded-xl bg-soft nb-sub">❄️ Built-In 72-Hour Rule</span>
+            <span class="px-3 py-1.5 rounded-xl bg-soft nb-sub">📱 Interactive iOS Widgets</span>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Neo-Brutalist iPhone Showcase -->
+        <div class="lg:col-span-5 flex justify-center relative pt-4 lg:pt-0">
+          <div class="relative w-full max-w-[340px]">
+            <!-- Background Accent Dot Panel -->
+            <div class="absolute -inset-4 rounded-[32px] bg-gold/60 border-2 border-ink pixel-dots -rotate-2"></div>
+
+            <!-- iPhone Shell -->
+            <div class="relative bg-cream border-[3px] border-ink rounded-[34px] shadow-[6px_6px_0_#171a16] p-4 space-y-3.5">
+              <!-- iOS Notch / Header -->
+              <div class="flex items-center justify-between px-1">
+                <span class="text-xs font-black tracking-tight">9:41</span>
+                <div class="w-20 h-5 bg-ink rounded-full"></div>
+                <span class="text-xs font-black">5G 🔋</span>
+              </div>
+
+              <!-- App Header -->
+              <div class="flex items-center justify-between pt-1">
+                <span class="font-black text-base">PennyMunch</span>
+                <div class="flex items-center gap-1.5">
+                  <span class="px-2.5 py-1 rounded-lg bg-gold border-2 border-ink text-[11px] font-extrabold">↗ Share</span>
+                  <span class="w-7 h-7 rounded-lg bg-white border-2 border-ink flex items-center justify-center text-xs">⚙</span>
+                </div>
+              </div>
+
+              <!-- Mint Home Hero Card (with Pop-Out Munchy) -->
+              <div class="relative bg-mint border-[2.5px] border-ink rounded-2xl shadow-[3px_3px_0_#171a16] p-4 flex items-center justify-between overflow-visible">
+                <div class="space-y-1.5 z-10">
+                  <div class="text-[10px] font-extrabold tracking-wider uppercase text-ink/70">Estimated Savings</div>
+                  <div class="text-3xl font-black tracking-tight leading-none">$486.50</div>
+                  <div class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white border-[1.5px] border-ink text-[11px] font-extrabold">
+                    ⇄ 24.3h work
+                  </div>
+                  <div class="text-[11px] font-bold text-ink/80 pt-0.5">⏱ ≈ 3.0 workdays back</div>
+                </div>
+
+                <!-- Interactive Unboxed Pop-Out Munchy (Welcome/Plump) -->
+                <div class="relative -mr-5 -mb-5 z-20" onclick="triggerMunchyQuip(this, 'hero')">
+                  <div class="speech-bubble" role="status">Coins taste way better than buyer's remorse!</div>
+                  <img src="/assets/character/welcome.gif" alt="Munchy the pixel wallet pet waving hello" width="96" height="96" class="munchy-bob w-24 h-24 object-contain" id="hero-munchy" title="Tap Munchy!" />
+                </div>
+              </div>
+
+              <!-- Dream Bucket Card -->
+              <div class="bg-white border-[2.5px] border-ink rounded-2xl shadow-[3px_3px_0_#171a16] p-3.5 space-y-2">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-2">
+                    <span class="text-lg">✈️</span>
+                    <div>
+                      <div class="text-xs font-extrabold">Japan Trip</div>
+                      <div class="text-[11px] font-semibold text-ink/60">$640 of $1,000 saved</div>
+                    </div>
+                  </div>
+                  <span class="px-2 py-0.5 rounded-md bg-soft nb-sub text-xs font-black">64%</span>
+                </div>
+                <div class="w-full h-3 bg-soft rounded-full border-[1.5px] border-ink overflow-hidden">
+                  <div class="h-full bg-mint border-r-[1.5px] border-ink" style="width: 64%;"></div>
+                </div>
+              </div>
+
+              <!-- Mini Bottom Nav Preview -->
+              <div class="bg-cream border-t-2 border-ink pt-2.5 flex items-center justify-around text-[10px] font-extrabold">
+                <span class="text-ink">🏠 Home</span>
+                <span class="text-ink/50">❄️ Freezer</span>
+                <span class="w-9 h-9 rounded-full bg-hotpink border-2 border-ink shadow-[2px_2px_0_#171a16] flex items-center justify-center text-lg font-black -mt-4">+</span>
+                <span class="text-ink/50">🏆 Wins</span>
+              </div>
+            </div>
+
+            <!-- Floating Badge 1: Frozen Item -->
+            <div class="hidden sm:flex items-center gap-2 px-3 py-2 bg-ice nb-card-sm absolute -left-10 bottom-24 -rotate-3 z-30">
+              <span class="text-base">❄️</span>
+              <div class="leading-tight">
+                <div class="text-xs font-black">Sneakers · $129</div>
+                <div class="text-[10px] font-bold text-ink/70">Frozen 72h · Cooling</div>
+              </div>
+            </div>
+
+            <!-- Floating Badge 2: Impulse Graveyard -->
+            <div class="hidden sm:flex items-center gap-2 px-3 py-2 bg-white nb-card-sm absolute -right-8 -top-5 rotate-3 z-30">
+              <span class="text-base">🪦</span>
+              <div class="leading-tight">
+                <div class="text-xs font-black">R.I.P. $129 Impulse</div>
+                <div class="text-[10px] font-bold text-ink/70">6.5 hrs of life saved</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. INTERACTIVE SEO TOOL (#calculator) ==================== -->
+    <section id="calculator" class="py-16 sm:py-24 bg-soft border-y-2 border-ink">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-10 space-y-3">
+          <div class="inline-block px-3 py-1 rounded-full bg-white border-2 border-ink text-xs font-extrabold uppercase tracking-wider">
+            Free Interactive 72-Hour Rule Tool
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-ink">
+            How Many Hours of Your Life Does That Impulse Really Cost?
+          </h2>
+          <p class="text-base text-ink/75">
+            Before you hit checkout, test the <strong>72-hour rule</strong> and work-hours converter. Skip it to feed Munchy right now.
+          </p>
+        </div>
+
+        <!-- Calculator Neo-Brutalist Card -->
+        <div class="nb-card bg-cream p-5 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Left: Inputs -->
+          <div class="lg:col-span-6 space-y-5">
+            <div>
+              <label class="block text-xs font-extrabold uppercase tracking-wider text-ink/70 mb-2">
+                1. Quick-Fill a Common Impulse
+              </label>
+              <div class="flex flex-wrap gap-2" id="preset-items">
+                <button type="button" class="preset-pill px-3 py-1.5 text-xs font-bold" data-name="Iced Latte" data-price="6">☕ $6 Iced Latte</button>
+                <button type="button" class="preset-pill px-3 py-1.5 text-xs font-bold" data-name="Food Delivery" data-price="28">🥡 $28 Delivery</button>
+                <button type="button" class="preset-pill active px-3 py-1.5 text-xs font-bold" data-name="Retro Sneakers" data-price="129">👟 $129 Sneakers</button>
+                <button type="button" class="preset-pill px-3 py-1.5 text-xs font-bold" data-name="Headphones" data-price="199">🎧 $199 Headphones</button>
+                <button type="button" class="preset-pill px-3 py-1.5 text-xs font-bold" data-name="Late-Night Cart" data-price="65">🛍️ $65 Late-Night Cart</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="calc-item" class="block text-xs font-extrabold uppercase tracking-wider text-ink/70 mb-1.5">
+                  Item Name
+                </label>
+                <input id="calc-item" type="text" value="Retro Sneakers" maxlength="40"
+                  class="w-full px-3.5 py-2.5 bg-white border-2 border-ink rounded-xl font-bold text-sm focus:outline-none focus:ring-2 focus:ring-ink" />
+              </div>
+              <div>
+                <label for="calc-price" class="block text-xs font-extrabold uppercase tracking-wider text-ink/70 mb-1.5">
+                  Price ($)
+                </label>
+                <input id="calc-price" type="number" min="1" max="50000" step="0.5" value="129"
+                  class="w-full px-3.5 py-2.5 bg-white border-2 border-ink rounded-xl font-bold text-sm focus:outline-none focus:ring-2 focus:ring-ink" />
+              </div>
+            </div>
+
+            <div>
+              <div class="flex items-center justify-between mb-1.5">
+                <label for="calc-wage" class="text-xs font-extrabold uppercase tracking-wider text-ink/70">
+                  Your Take-Home Hourly Wage ($/hr)
+                </label>
+                <div class="flex gap-1.5" id="preset-wages">
+                  <button type="button" class="preset-pill px-2.5 py-0.5 text-xs font-bold" data-wage="15">$15</button>
+                  <button type="button" class="preset-pill active px-2.5 py-0.5 text-xs font-bold" data-wage="20">$20</button>
+                  <button type="button" class="preset-pill px-2.5 py-0.5 text-xs font-bold" data-wage="30">$30</button>
+                  <button type="button" class="preset-pill px-2.5 py-0.5 text-xs font-bold" data-wage="50">$50</button>
+                </div>
+              </div>
+              <input id="calc-wage" type="number" min="1" max="1000" step="1" value="20"
+                class="w-full px-3.5 py-2.5 bg-white border-2 border-ink rounded-xl font-bold text-sm focus:outline-none focus:ring-2 focus:ring-ink" />
+            </div>
+
+            <!-- Live Session Kept Counter (Hidden until first skip) -->
+            <div id="kept-banner" class="hidden p-3.5 rounded-xl bg-mint nb-sub flex items-center justify-between gap-3">
+              <div>
+                <div class="text-xs font-extrabold uppercase tracking-wide text-ink/70">Practice Win Logged!</div>
+                <div class="text-base font-black text-ink">You just kept <span id="kept-total">$0</span>!</div>
+              </div>
+              <button type="button" onclick="openAppStoreModal('calculator_win')" class="px-3 py-2 rounded-lg bg-ink text-white text-xs font-extrabold hover:opacity-90 transition-opacity">
+                Track for real →
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Live Result Panel -->
+          <div class="lg:col-span-6 space-y-4">
+            <div id="calc-result-box" class="p-5 rounded-2xl bg-coral nb-sub transition-colors duration-300 relative overflow-visible">
+              <div class="flex items-start justify-between gap-4">
+                <div class="space-y-1">
+                  <div class="text-xs font-extrabold uppercase tracking-wider text-ink/70">True Life Cost</div>
+                  <div class="text-3xl sm:text-4xl font-black text-ink" id="res-hours">6.5 hours of work</div>
+                  <div class="text-xs font-bold text-ink/75" id="res-workdays">≈ 0.8 full workdays traded away</div>
+                </div>
+
+                <!-- Calculator Munchy Sprite -->
+                <div class="relative shrink-0" id="calc-munchy-wrap" onclick="triggerMunchyQuip(this, 'calc')">
+                  <div class="speech-bubble" role="status">Wait 72 hours before you buy it!</div>
+                  <img src="/assets/character/hungry.png" alt="Hungry Munchy waiting to be fed the money you did not spend" width="80" height="80" loading="lazy" class="munchy-bob w-20 h-20 object-contain" id="calc-munchy" />
+                </div>
+              </div>
+
+              <!-- Inner Flat Breakdown Tiles -->
+              <div class="grid grid-cols-2 gap-3 mt-4">
+                <div class="bg-white/85 p-3 rounded-xl nb-sub">
+                  <div class="text-[11px] font-bold text-ink/60">Recommended Cooldown</div>
+                  <div class="text-sm font-black text-ink mt-0.5" id="res-rule">❄️ 72-Hour Rule</div>
+                </div>
+                <div class="bg-white/85 p-3 rounded-xl nb-sub">
+                  <div class="text-[11px] font-bold text-ink/60">If Skipped 2× / Month</div>
+                  <div class="text-sm font-black text-ink mt-0.5" id="res-yearly">$3,096 / year</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Interactive Action Buttons -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <button type="button" id="btn-skip-feed" class="nb-btn-primary px-4 py-3.5 text-sm flex items-center justify-center gap-2">
+                <span>✦ Skip It &amp; Feed Munchy</span>
+              </button>
+              <button type="button" id="btn-freeze-item" class="nb-btn-ice px-4 py-3.5 text-sm flex items-center justify-center gap-2">
+                <span>❄️ Freeze It (<span id="btn-freeze-label">72h Rule</span>)</span>
+              </button>
+            </div>
+
+            <!-- Simulated Freezer Preview (Shown when user clicks Freeze It) -->
+            <div id="freeze-preview" class="hidden p-4 rounded-xl bg-ice nb-sub flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div class="space-y-0.5">
+                <div class="text-xs font-black text-ink">🧊 <span id="frozen-item-name">Retro Sneakers</span> is now chilling!</div>
+                <div class="text-xs font-semibold text-ink/75">We'll nudge you in <span id="frozen-days-label">3 days</span> so you never regret a purchase.</div>
+              </div>
+              <button type="button" onclick="openAppStoreModal('calculator_freeze')" class="shrink-0 px-3.5 py-2 rounded-lg bg-ink text-white text-xs font-extrabold">
+                Set real reminder in iOS →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. CORE FEATURES SHOWCASE (#how-it-works) ==================== -->
+    <section id="how-it-works" class="py-16 sm:py-24">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <div class="inline-block px-3 py-1 rounded-full bg-mint border-2 border-ink text-xs font-extrabold uppercase tracking-wider">
+            How PennyMunch Works
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-ink">
+            The Anti-Budgeting App Built to Actually Stop Impulse Buying
+          </h2>
+          <p class="text-base text-ink/75">
+            Spreadsheets track money after it's gone. PennyMunch steps in <em>before</em> you tap Buy Now.
+          </p>
+        </div>
+
+        <!-- 2x2 Neo-Brutalist Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Feature 1 -->
+          <article class="nb-card bg-white p-6 sm:p-7 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-ice border-2 border-ink flex items-center justify-center text-2xl">❄️</div>
+              <h3 class="text-xl font-black text-ink">The 72-Hour Impulse Freezer &amp; Graveyard</h3>
+              <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+                Drop tempting items into your <strong>Impulse Freezer</strong> with automatic 1-to-7-day cooldowns based on price. When the urge fades, bury skipped buys in your <strong>Impulse Graveyard</strong> and share R.I.P. tombstone cards.
+              </p>
+            </div>
+            <div class="p-3 rounded-xl bg-soft nb-sub text-xs font-bold text-ink/80 flex items-center justify-between">
+              <span>🪦 R.I.P. $129 Retro Sneakers</span>
+              <span class="px-2 py-0.5 rounded bg-mint font-extrabold">Buried</span>
+            </div>
+          </article>
+
+          <!-- Feature 2 -->
+          <article class="nb-card bg-white p-6 sm:p-7 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-gold border-2 border-ink flex items-center justify-center text-2xl">⏱️</div>
+              <h3 class="text-xl font-black text-ink">See Prices in Real Work Hours</h3>
+              <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+                Abstract price tags are easy to ignore. PennyMunch instantly converts every cart total into <strong>hours and full workdays of your life</strong>—making it effortless to ask, <em>"Is this worth 6 hours at my desk?"</em>
+              </p>
+            </div>
+            <div class="p-3 rounded-xl bg-soft nb-sub text-xs font-bold text-ink/80 flex items-center justify-between">
+              <span>$486.50 kept this month</span>
+              <span class="px-2 py-0.5 rounded bg-gold font-extrabold">≈ 3.0 workdays back</span>
+            </div>
+          </article>
+
+          <!-- Feature 3 -->
+          <article class="nb-card bg-white p-6 sm:p-7 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-mint border-2 border-ink flex items-center justify-center text-2xl">👾</div>
+              <h3 class="text-xl font-black text-ink">Live Pixel Munchy &amp; iOS Home Screen Widgets</h3>
+              <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+                Keep Munchy right on your iPhone Home Screen (2×2 glance, 4×2 interactive <strong>+ Quick Log</strong>, and Lock Screen Dream progress). Feed him in 2 seconds without even opening the app.
+              </p>
+            </div>
+            <div class="p-3 rounded-xl bg-soft nb-sub text-xs font-bold text-ink/80 flex items-center justify-between">
+              <span>📱 iOS 17+ Interactive Widget</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-ink/20 font-extrabold">1-Tap Log</span>
+            </div>
+          </article>
+
+          <!-- Feature 4 -->
+          <article class="nb-card bg-white p-6 sm:p-7 flex flex-col justify-between space-y-4">
+            <div class="space-y-3">
+              <div class="w-12 h-12 rounded-xl bg-soft border-2 border-ink flex items-center justify-center text-2xl">🔒</div>
+              <h3 class="text-xl font-black text-ink">Zero-Shame &amp; 100% Bank-Free Privacy</h3>
+              <p class="text-sm sm:text-base text-ink/75 leading-relaxed">
+                No Plaid, no bank logins, no scolding red alerts. Snap a shopping screenshot for instant on-device price scanning (<strong>Apple Vision OCR</strong>) and keep everything private with optional encrypted iCloud sync.
+              </p>
+            </div>
+            <div class="p-3 rounded-xl bg-soft nb-sub text-xs font-bold text-ink/80 flex items-center justify-between">
+              <span>📸 On-Device Screenshot Scan</span>
+              <span class="px-2 py-0.5 rounded bg-white border border-ink/20 font-extrabold">Zero Cloud Upload</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. 2027 NO-BUY PLAYBOOK (#no-buy-guide) ==================== -->
+    <section id="no-buy-guide" class="py-16 sm:py-24 bg-soft border-y-2 border-ink">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 space-y-10">
+        <div class="max-w-3xl space-y-3">
+          <div class="inline-block px-3 py-1 rounded-full bg-gold border-2 border-ink text-xs font-extrabold uppercase tracking-wider">
+            2027 Playbook · Underconsumption Core
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-ink">
+            Built for Your 2027 No-Buy January, No-Spend Challenge &amp; Low-Buy Year
+          </h2>
+          <p class="text-base text-ink/75 leading-relaxed">
+            Whether you're doing a strict 30-day <strong>No-Buy January</strong> or a sustainable <strong>Low-Buy Year</strong>, willpower alone fades by week two. PennyMunch gives your challenge structure, visual streaks, and a real Dream destination for every dollar you keep.
+          </p>
+        </div>
+
+        <!-- Neo-Brutalist Comparison Table -->
+        <div class="nb-card bg-white overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse min-w-[640px]">
+              <thead>
+                <tr class="bg-gold border-b-2 border-ink text-xs font-black uppercase tracking-wider text-ink">
+                  <th class="p-4">Challenge Style</th>
+                  <th class="p-4">Best For</th>
+                  <th class="p-4">Core Rule</th>
+                  <th class="p-4">How PennyMunch Helps</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-ink/15 text-sm">
+                <tr class="hover:bg-cream/60">
+                  <td class="p-4 font-black">No-Buy January<br/><span class="text-xs font-semibold text-ink/60">30-Day Sprint</span></td>
+                  <td class="p-4 text-ink/80">Post-holiday reset &amp; fast cash build</td>
+                  <td class="p-4 text-ink/80">Essentials only; pause all non-essential shopping for 31 days.</td>
+                  <td class="p-4 font-semibold text-ink">2-second daily win logging + visual heatmap calendar + mindful streak badges.</td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="p-4 font-black">Low-Buy Year<br/><span class="text-xs font-semibold text-ink/60">Sustainable Habit</span></td>
+                  <td class="p-4 text-ink/80">Long-term wealth &amp; funding big Dreams</td>
+                  <td class="p-4 text-ink/80">Set intentional categories &amp; cut mindless treats by 50%.</td>
+                  <td class="p-4 font-semibold text-ink">Independent Dream buckets + Sunday transfer nudges + spending trigger insights.</td>
+                </tr>
+                <tr class="hover:bg-cream/60">
+                  <td class="p-4 font-black">72-Hour Rule<br/><span class="text-xs font-semibold text-ink/60">Daily Guardrail</span></td>
+                  <td class="p-4 text-ink/80">Late-night scrolling &amp; flash-sale traps</td>
+                  <td class="p-4 text-ink/80">Never buy a non-essential item until it cools off for 72 hours.</td>
+                  <td class="p-4 font-semibold text-ink">Automated Impulse Freezer countdowns + 7-day zero-shame check-ins if you buy.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- ADHD & Dopamine Spenders Callout -->
+        <div class="nb-card-sm bg-mint p-5 sm:p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+          <div class="flex items-start gap-3.5">
+            <span class="text-2xl shrink-0">🧠</span>
+            <div class="space-y-1">
+              <div class="text-sm font-black uppercase tracking-wide text-ink">Designed for ADHD &amp; Dopamine Spenders</div>
+              <p class="text-sm text-ink/85 max-w-2xl">
+                Traditional spreadsheets fail because they offer zero instant reward. PennyMunch swaps the shopping dopamine hit for an immediate 2-second win: feed Munchy, watch him bounce and evolve, and see your real workdays come back to you.
+              </p>
+            </div>
+          </div>
+          <button type="button" onclick="openAppStoreModal('adhd_callout')" class="nb-btn-primary px-5 py-3 text-sm shrink-0">
+            Adopt Munchy Free →
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. TRANSPARENT PRICING (#pricing) ==================== -->
+    <section id="pricing" class="py-16 sm:py-24">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <div class="inline-block px-3 py-1 rounded-full bg-soft border-2 border-ink text-xs font-extrabold uppercase tracking-wider">
+            Transparent, Anti-Subscription Pricing
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-ink">
+            Save Hundreds. Never Get Trapped in Another Subscription.
+          </h2>
+          <p class="text-base text-ink/75">
+            Start free forever. Upgrade only if Munchy pays for himself—with a 7-day free trial (plus a Day-5 reminder) or a one-time Lifetime pass.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <!-- Free Forever Card -->
+          <div class="nb-card bg-white p-6 sm:p-8 flex flex-col justify-between space-y-6">
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <h3 class="text-2xl font-black">Free Forever</h3>
+                <span class="px-3 py-1 rounded-full bg-soft nb-sub text-xs font-extrabold">$0</span>
+              </div>
+              <p class="text-sm text-ink/75">Everything you need to start your No-Buy Challenge and beat impulse buys today.</p>
+              <ul class="space-y-2.5 text-sm font-semibold text-ink/85 pt-2">
+                <li class="flex items-center gap-2"><span>✓</span> 2-second daily win logging &amp; work-hours math</li>
+                <li class="flex items-center gap-2"><span>✓</span> Impulse Freezer (up to 4 chilling items)</li>
+                <li class="flex items-center gap-2"><span>✓</span> 1 active Dream savings bucket</li>
+                <li class="flex items-center gap-2"><span>✓</span> 3 free screenshot price scans / month</li>
+                <li class="flex items-center gap-2"><span>✓</span> Shareable Impulse Graveyard tombstones</li>
+              </ul>
+            </div>
+            <button type="button" onclick="openAppStoreModal('pricing_free')" class="nb-btn-secondary w-full py-3.5 text-sm">
+              Download Free on iOS
+            </button>
+          </div>
+
+          <!-- PennyMunch Pro Card -->
+          <div class="nb-card bg-gold p-6 sm:p-8 flex flex-col justify-between space-y-6 relative overflow-visible">
+            <!-- Floating Boss Munchy -->
+            <div class="absolute -top-9 right-5" onclick="triggerMunchyQuip(this, 'boss')">
+              <div class="speech-bubble" role="status">Pay once, own forever. Boss move!</div>
+              <img src="/assets/character/boss.png" alt="Boss Munchy with gold chain and sunglasses" width="80" height="80" loading="lazy" class="munchy-bob w-20 h-20 object-contain" id="pricing-munchy" />
+            </div>
+
+            <div class="space-y-4">
+              <div>
+                <span class="inline-block px-2.5 py-0.5 rounded-md bg-ink text-white text-[11px] font-extrabold uppercase tracking-wider mb-2">
+                  Most Popular · Risk-Free
+                </span>
+                <h3 class="text-2xl font-black">PennyMunch Pro</h3>
+              </div>
+
+              <!-- 3 Clear Options -->
+              <div class="space-y-2.5">
+                <div class="p-3 rounded-xl bg-white border-2 border-ink flex items-center justify-between">
+                  <div>
+                    <div class="text-sm font-black">Annual <span class="ml-1 px-1.5 py-0.5 rounded bg-mint text-[10px] font-extrabold">7-Day Free Trial</span></div>
+                    <div class="text-xs font-semibold text-ink/65">$2.49/mo · Day-5 reminder before billing</div>
+                  </div>
+                  <div class="text-base font-black">$29.99/yr</div>
+                </div>
+                <div class="p-3 rounded-xl bg-mint border-2 border-ink flex items-center justify-between">
+                  <div>
+                    <div class="text-sm font-black">Lifetime <span class="ml-1 px-1.5 py-0.5 rounded bg-ink text-white text-[10px] font-extrabold">Best Value</span></div>
+                    <div class="text-xs font-semibold text-ink/75">Pay once, own forever — no subscriptions</div>
+                  </div>
+                  <div class="text-base font-black">$49.99</div>
+                </div>
+                <div class="p-2.5 px-3 rounded-xl bg-white/75 nb-sub flex items-center justify-between text-xs font-bold">
+                  <span>Monthly Flexible (Cancel anytime)</span>
+                  <span class="font-black">$5.99/mo</span>
+                </div>
+              </div>
+
+              <ul class="space-y-2 text-sm font-semibold text-ink pt-1">
+                <li class="flex items-center gap-2"><span>✦</span> Unlimited Freezer slots &amp; Screenshot OCR scans</li>
+                <li class="flex items-center gap-2"><span>✦</span> Unlimited Dream buckets &amp; Interactive iOS Widgets</li>
+                <li class="flex items-center gap-2"><span>✦</span> Behavioral Spending Insights &amp; Encrypted iCloud Sync</li>
+              </ul>
+            </div>
+
+            <button type="button" onclick="openAppStoreModal('pricing_pro')" class="nb-btn-primary w-full py-3.5 text-sm">
+              Start 7-Day Free Trial on iOS →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. SEO FAQ ACCORDION (#faq) ==================== -->
+    <section id="faq" class="py-16 sm:py-24 bg-soft border-t-2 border-ink">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6">
+        <div class="text-center mb-10 space-y-2">
+          <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-ink">Frequently Asked Questions</h2>
+          <p class="text-sm sm:text-base text-ink/70">Everything you need to know about stopping impulse buys with PennyMunch.</p>
+        </div>
+
+        <div class="space-y-3.5" id="faq-list">
+          <!-- FAQ 1 -->
+          <div class="faq-item nb-card-sm bg-white" data-open="true">
+            <button type="button" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base" onclick="toggleFaq(this)">
+              <span>How does PennyMunch help stop impulse buying?</span>
+              <span class="faq-chevron transition-transform duration-200 text-lg shrink-0">▾</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 text-sm text-ink/80 leading-relaxed">
+                PennyMunch interrupts the impulse-buying loop in two ways: first, it translates every price tag into real hours of your life based on your take-home hourly wage; second, it gives you a 2-second dopamine reward by letting you feed the money you did not spend to Munchy, your 16-bit pixel wallet pet, while pushing your Dream goal bar forward.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item nb-card-sm bg-white" data-open="false">
+            <button type="button" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base" onclick="toggleFaq(this)">
+              <span>What is the 72-hour rule in shopping, and how does the Freezer automate it?</span>
+              <span class="faq-chevron transition-transform duration-200 text-lg shrink-0">▾</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 text-sm text-ink/80 leading-relaxed">
+                The 72-hour rule in shopping means waiting three full days before buying any non-essential item so the emotional urge fades. PennyMunch's Impulse Freezer automates this with smart 1-to-7-day cooldowns based on price, sends a gentle reminder when an item thaws, and lets you bury skipped impulses in your Impulse Graveyard.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item nb-card-sm bg-white" data-open="false">
+            <button type="button" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base" onclick="toggleFaq(this)">
+              <span>Can I use PennyMunch for a No-Buy January, No-Spend Challenge, or Low-Buy Year?</span>
+              <span class="faq-chevron transition-transform duration-200 text-lg shrink-0">▾</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 text-sm text-ink/80 leading-relaxed">
+                Yes. PennyMunch is built specifically for No-Buy January sprints, 30-day No-Spend Challenges, and sustainable Low-Buy Years. You can log daily wins in 2 seconds, track your mindful streak on a visual heatmap calendar, and review slip-ups with zero shame.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item nb-card-sm bg-white" data-open="false">
+            <button type="button" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base" onclick="toggleFaq(this)">
+              <span>Do I have to link my bank account or credit cards?</span>
+              <span class="faq-chevron transition-transform duration-200 text-lg shrink-0">▾</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 text-sm text-ink/80 leading-relaxed">
+                Never. PennyMunch is 100% bank-free and privacy-first. There is no Plaid integration, no account login wall, and no bank credentials required. All data stays locally on your iPhone with optional encrypted iCloud sync for Pro users.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item nb-card-sm bg-white" data-open="false">
+            <button type="button" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base" onclick="toggleFaq(this)">
+              <span>Is PennyMunch free, and how does the 7-day Pro trial work?</span>
+              <span class="faq-chevron transition-transform duration-200 text-lg shrink-0">▾</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 text-sm text-ink/80 leading-relaxed">
+                PennyMunch includes a generous Free Forever tier with 2-second win logging, up to 4 Freezer slots, 1 Dream goal, and 3 free screenshot scans per month. If you upgrade to Pro Annual ($29.99/year), you get a 7-day free trial with a friendly Day-5 reminder before billing starts—or you can choose the $49.99 one-time Lifetime option with zero subscriptions.
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item nb-card-sm bg-white" data-open="false">
+            <button type="button" class="w-full p-5 text-left flex items-center justify-between gap-4 font-extrabold text-sm sm:text-base" onclick="toggleFaq(this)">
+              <span>Why does a pixel pet work better than a normal budgeting spreadsheet (especially for ADHD)?</span>
+              <span class="faq-chevron transition-transform duration-200 text-lg shrink-0">▾</span>
+            </button>
+            <div class="faq-content">
+              <div class="faq-inner px-5 text-sm text-ink/80 leading-relaxed">
+                Traditional budgeting apps punish you after you overspend, which triggers avoidance and guilt. For ADHD and dopamine spenders, PennyMunch replaces the shopping rush with immediate visual feedback: Munchy evolves as you save, celebrates every skipped impulse with pixel coins, and lives right on your iPhone Home Screen widget.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. FINAL CTA BANNER ==================== -->
+    <section class="py-16 sm:py-20">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6">
+        <div class="nb-card bg-mint p-8 sm:p-12 flex flex-col md:flex-row items-center justify-between gap-8 text-center md:text-left">
+          <div class="space-y-3 max-w-xl">
+            <h2 class="text-3xl sm:text-4xl font-black tracking-tight text-ink">
+              Ready to Reclaim Your Money and Your Time?
+            </h2>
+            <p class="text-base text-ink/80 font-medium">
+              Adopt Munchy on iOS today. Build your personal savings plan in 60 seconds—no bank account required.
+            </p>
+            <div class="pt-2">
+              <button type="button" onclick="openAppStoreModal('final_banner')" class="nb-btn-primary px-7 py-4 text-base inline-flex items-center gap-2.5">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.7-1.15 1.85-1 2.97 1.07.08 2.16-.53 2.82-1.34z"/></svg>
+                <span>Download PennyMunch Free</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="relative shrink-0" onclick="triggerMunchyQuip(this, 'celebration')">
+            <div class="speech-bubble" role="status">Let's crush your 2027 No-Buy!</div>
+            <img src="/assets/character/celebration.png" alt="Munchy celebrating your no-buy wins" width="128" height="128" loading="lazy" class="munchy-bob w-32 h-32 object-contain" id="final-munchy" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="border-t-2 border-ink bg-cream py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="space-y-2">
+        <div class="font-black text-lg">PennyMunch</div>
+        <p class="text-xs text-ink/65 max-w-xs">
+          Zero-shame anti-impulse buying &amp; No-Buy Challenge app for iOS. Built with love and 16-bit pixels.
+        </p>
+      </div>
+
+      <!-- SEO Topical Links & Legal -->
+      <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs font-bold text-ink/80">
+        <a href="/no-buy-january/" class="hover:text-ink underline decoration-ink/30">No-Buy January 2027</a>
+        <a href="/work-hours-calculator/" class="hover:text-ink underline decoration-ink/30">Work Hours Calculator</a>
+        <a href="/no-buy-january/" class="hover:text-ink underline decoration-ink/30">No-Spend Challenge Tracker</a>
+        <a href="/privacy.html" class="hover:text-ink underline decoration-ink/30">Privacy Policy</a>
+        <a href="/support.html" class="hover:text-ink underline decoration-ink/30">Support</a>
+        <a href="mailto:wobuaiqiban@icloud.com" class="hover:text-ink underline decoration-ink/30">Contact</a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 mt-8 pt-6 border-t border-ink/10 text-xs text-ink/50 flex justify-between">
+      <span>© 2026–2027 PennyMunch. All rights reserved.</span>
+      <span>iOS 17+ · Privacy-First</span>
+    </div>
+  </footer>
+
+  <!-- ==================== MOBILE STICKY DOWNLOAD BAR ==================== -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-cream/95 backdrop-blur-sm border-t-2 border-ink p-3 flex items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5 min-w-0">
+      <div class="w-9 h-9 rounded-lg bg-mint border-2 border-ink flex items-center justify-center shrink-0 font-black text-sm">🪙</div>
+      <div class="leading-tight truncate">
+        <div class="text-xs font-black truncate">PennyMunch</div>
+        <div class="text-[11px] font-semibold text-ink/65 truncate">Free on iOS · No Bank Link</div>
+      </div>
+    </div>
+    <button type="button" onclick="openAppStoreModal('mobile_sticky')" class="nb-btn-primary px-4 py-2.5 text-xs shrink-0">
+      Download Free
+    </button>
+  </div>
+
+  <!-- ==================== APP STORE HANDOFF MODAL (No alert()) ==================== -->
+  <div id="appstore-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="nb-card bg-cream max-w-md w-full p-6 space-y-5 relative">
+      <button type="button" onclick="closeAppStoreModal()" aria-label="Close modal"
+        class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-white border-2 border-ink flex items-center justify-center font-black hover:bg-soft">
+        ×
+      </button>
+
+      <div class="text-center space-y-2 pt-2">
+        <div class="inline-block px-3 py-1 rounded-full bg-mint border-2 border-ink text-[11px] font-extrabold uppercase tracking-wider">
+          iOS App Store
+        </div>
+        <h3 id="modal-title" class="text-2xl font-black text-ink">Get PennyMunch on iPhone</h3>
+        <p class="text-sm text-ink/75">
+          Start your 60-second savings plan, put Munchy on your Home Screen, and freeze your next impulse buy.
+        </p>
+      </div>
+
+      <!-- Simulated QR / App Store Preview Box -->
+      <div class="p-4 rounded-2xl bg-soft nb-sub flex items-center gap-4">
+        <div class="w-20 h-20 rounded-xl bg-white border-2 border-ink p-2 shrink-0 flex items-center justify-center">
+          <!-- Crisp stylized pixel QR icon -->
+          <svg viewBox="0 0 20 20" class="w-full h-full" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="1" width="6" height="6" fill="#171a16"/><rect x="2" y="2" width="4" height="4" fill="#fff"/><rect x="3" y="3" width="2" height="2" fill="#171a16"/>
+            <rect x="13" y="1" width="6" height="6" fill="#171a16"/><rect x="14" y="2" width="4" height="4" fill="#fff"/><rect x="15" y="3" width="2" height="2" fill="#171a16"/>
+            <rect x="1" y="13" width="6" height="6" fill="#171a16"/><rect x="2" y="14" width="4" height="4" fill="#fff"/><rect x="3" y="15" width="2" height="2" fill="#171a16"/>
+            <rect x="9" y="3" width="2" height="2" fill="#171a16"/><rect x="9" y="7" width="2" height="4" fill="#171a16"/>
+            <rect x="13" y="9" width="2" height="2" fill="#171a16"/><rect x="17" y="9" width="2" height="4" fill="#171a16"/>
+            <rect x="9" y="13" width="4" height="2" fill="#171a16"/><rect x="15" y="15" width="4" height="4" fill="#171a16"/>
+          </svg>
+        </div>
+        <div class="text-left space-y-1">
+          <div class="text-sm font-black">Scan with your iPhone</div>
+          <div class="text-xs text-ink/70">Or tap below to open the App Store directly. Free download · iOS 17+.</div>
+        </div>
+      </div>
+
+      <div class="space-y-2.5">
+        <a href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer"
+          class="nb-btn-primary w-full py-3.5 text-sm flex items-center justify-center gap-2">
+          <span>Open in App Store ↗</span>
+        </a>
+        <button type="button" onclick="closeAppStoreModal()" class="w-full py-2 text-xs font-bold text-ink/60 hover:text-ink">
+          Continue exploring the page
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT: PIXEL MUNCHY, CALCULATOR & INTERACTIONS ==================== -->
+  <script>
+    // 1. Real Munchy artwork lives in /assets/character/ (welcome/hungry/boss/celebration)
+    // Interactive Munchy Quips
+    const QUIPS = {
+      hero: [
+        "Coins taste way better than buyer's remorse!",
+        "Zero bank links. 100% cozy saving.",
+        "That's 3.0 full workdays back in your pocket!"
+      ],
+      calc: [
+        "Wait 72 hours—future you will thank you!",
+        "Feed me that cash instead!",
+        "Is it really worth your work hours?"
+      ],
+      boss: [
+        "Pay once, own forever. Boss move!",
+        "Day-5 trial reminder—zero surprises.",
+        "I usually pay for myself in week one."
+      ],
+      celebration: [
+        "Let's crush your 2027 No-Buy!",
+        "Nom nom nom… delicious saved dollars!",
+        "Ready to fund your next Dream?"
+      ]
+    };
+
+    function triggerMunchyQuip(wrapperEl, poolKey) {
+      const bubble = wrapperEl.querySelector('.speech-bubble');
+      const sprite = wrapperEl.querySelector('.munchy-bob');
+      if (!bubble || !sprite) return;
+
+      const list = QUIPS[poolKey] || QUIPS.hero;
+      bubble.textContent = list[Math.floor(Math.random() * list.length)];
+      bubble.classList.add('show');
+
+      sprite.classList.remove('munchy-hop');
+      void sprite.offsetWidth;
+      sprite.classList.add('munchy-hop');
+
+      clearTimeout(wrapperEl._quipTimer);
+      wrapperEl._quipTimer = setTimeout(() => {
+        bubble.classList.remove('show');
+      }, 2600);
+    }
+
+    // 2. Interactive Work-Hours & 72-Hour Rule Calculator
+    const itemInput = document.getElementById('calc-item');
+    const priceInput = document.getElementById('calc-price');
+    const wageInput = document.getElementById('calc-wage');
+    const resHours = document.getElementById('res-hours');
+    const resWorkdays = document.getElementById('res-workdays');
+    const resRule = document.getElementById('res-rule');
+    const resYearly = document.getElementById('res-yearly');
+    const btnFreezeLabel = document.getElementById('btn-freeze-label');
+    const calcResultBox = document.getElementById('calc-result-box');
+    const calcMunchy = document.getElementById('calc-munchy');
+    const keptBanner = document.getElementById('kept-banner');
+    const keptTotalEl = document.getElementById('kept-total');
+    const freezePreview = document.getElementById('freeze-preview');
+
+    let sessionKept = 0;
+
+    function getCooldownRule(price) {
+      if (price < 30) return { label: '24-Hour Pause', short: '24h Rule', days: '1 day' };
+      if (price <= 150) return { label: '72-Hour Rule', short: '72h Rule', days: '3 days' };
+      if (price <= 300) return { label: '5-Day Freeze', short: '5-Day Rule', days: '5 days' };
+      return { label: '7-Day Deep Freeze', short: '7-Day Rule', days: '7 days' };
+    }
+
+    function updateCalculator(resetState = true) {
+      const price = Math.max(1, parseFloat(priceInput.value) || 0);
+      const wage = Math.max(1, parseFloat(wageInput.value) || 20);
+      const hours = price / wage;
+      const workdays = hours / 8;
+      const yearly = Math.round(price * 24); // skipped twice a month
+      const rule = getCooldownRule(price);
+
+      if (hours < 1) {
+        const mins = Math.max(1, Math.round(hours * 60));
+        resHours.textContent = `${mins} minutes of work`;
+        resWorkdays.textContent = `That's ${mins} mins of your life you don't have to trade`;
+      } else {
+        resHours.textContent = `${hours.toFixed(1)} hours of work`;
+        resWorkdays.textContent = `≈ ${workdays.toFixed(1)} full workdays traded away`;
+      }
+
+      resRule.textContent = `❄️ ${rule.label}`;
+      btnFreezeLabel.textContent = rule.short;
+      resYearly.textContent = `$${yearly.toLocaleString()} / year`;
+
+      if (resetState) {
+        calcResultBox.classList.remove('bg-mint');
+        calcResultBox.classList.add('bg-coral');
+        calcMunchy.src = '/assets/character/hungry.png';
+        freezePreview.classList.add('hidden');
+      }
+    }
+
+    // Preset Item Pills
+    document.querySelectorAll('#preset-items .preset-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#preset-items .preset-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        itemInput.value = btn.dataset.name;
+        priceInput.value = btn.dataset.price;
+        updateCalculator(true);
+      });
+    });
+
+    // Preset Wage Pills
+    document.querySelectorAll('#preset-wages .preset-pill').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#preset-wages .preset-pill').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        wageInput.value = btn.dataset.wage;
+        updateCalculator(true);
+      });
+    });
+
+    [itemInput, priceInput, wageInput].forEach(el => {
+      el.addEventListener('input', () => updateCalculator(true));
+    });
+
+    // Pixel Coin Burst Helper
+    function spawnCoins(container) {
+      for (let i = 0; i < 8; i++) {
+        const coin = document.createElement('div');
+        coin.className = 'coin-particle';
+        const angle = (Math.PI * 2 * i) / 8 + (Math.random() * 0.4);
+        const dist = 42 + Math.random() * 34;
+        coin.style.setProperty('--tx', `${Math.cos(angle) * dist}px`);
+        coin.style.setProperty('--ty', `${Math.sin(angle) * dist - 18}px`);
+        coin.style.left = '50%';
+        coin.style.top = '50%';
+        coin.innerHTML = `<svg width="16" height="16" viewBox="0 0 8 8" shape-rendering="crispEdges"><rect x="2" y="0" width="4" height="8" fill="#422015"/><rect x="0" y="2" width="8" height="4" fill="#422015"/><rect x="1" y="1" width="6" height="6" fill="#F7C631"/><rect x="3" y="2" width="2" height="4" fill="#FFF1A8"/></svg>`;
+        container.appendChild(coin);
+        setTimeout(() => coin.remove(), 900);
+      }
+    }
+
+    // Skip It & Feed Munchy Action
+    document.getElementById('btn-skip-feed').addEventListener('click', () => {
+      const price = Math.max(1, parseFloat(priceInput.value) || 0);
+      sessionKept += price;
+
+      calcResultBox.classList.remove('bg-coral');
+      calcResultBox.classList.add('bg-mint');
+      calcMunchy.src = '/assets/character/celebration.gif';
+
+      const wrap = document.getElementById('calc-munchy-wrap');
+      spawnCoins(wrap);
+      triggerMunchyQuip(wrap, 'celebration');
+
+      keptTotalEl.textContent = `$${sessionKept.toLocaleString(undefined, { maximumFractionDigits: 2 })}`;
+      keptBanner.classList.remove('hidden');
+      freezePreview.classList.add('hidden');
+    });
+
+    // Freeze It Action
+    document.getElementById('btn-freeze-item').addEventListener('click', () => {
+      const price = Math.max(1, parseFloat(priceInput.value) || 0);
+      const name = itemInput.value.trim() || 'Your Impulse Item';
+      const rule = getCooldownRule(price);
+
+      document.getElementById('frozen-item-name').textContent = name;
+      document.getElementById('frozen-days-label').textContent = rule.days;
+      freezePreview.classList.remove('hidden');
+    });
+
+    // 3. FAQ Accordion
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.getAttribute('data-open') === 'true';
+      document.querySelectorAll('.faq-item').forEach(el => el.setAttribute('data-open', 'false'));
+      if (!isOpen) item.setAttribute('data-open', 'true');
+    }
+
+    // 4. App Store Modal
+    const modal = document.getElementById('appstore-modal');
+    function openAppStoreModal(source) {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeAppStoreModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeAppStoreModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAppStoreModal();
+    });
+
+    // Initialize calculator on load
+    updateCalculator(true);
+  </script>
 </body>
 </html>
