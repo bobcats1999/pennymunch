@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>No Buy January 2027: Rules, Tracker & How to Actually Finish</title>
+<meta name="description" content="No Buy January rules that work: what counts as essential, how to handle slips without quitting, and a free 31-day tracker. Plus the 72-hour freeze for impulse buys.">
+<link rel="canonical" href="https://pennymunch.app/no-buy-january/">
+<meta property="og:title" content="No Buy January 2027: Rules & Free Tracker">
+<meta property="og:description" content="A month of not buying non-essentials — with rules you can actually finish and a tracker that counts wins, not failures.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pennymunch.app/no-buy-january/">
+<meta property="og:image" content="https://pennymunch.app/assets/munchy-celebration.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What are the rules of No Buy January?","acceptedAnswer":{"@type":"Answer","text":"For 31 days you buy only essentials: groceries, bills, transport, medicine, and replacements for things that break. No clothes, gadgets, takeout splurges, or sale purchases. You define your exceptions before January 1st, not during a sale."}},
+{"@type":"Question","name":"What if I slip during No Buy January?","acceptedAnswer":{"@type":"Answer","text":"Log it and keep going. One purchase doesn't erase the money you already kept. Track wins, not streaks — streaks break, totals don't."}},
+{"@type":"Question","name":"How much money can No Buy January save?","acceptedAnswer":{"@type":"Answer","text":"It depends on your discretionary spending, but skipping one $6.50 coffee a day alone keeps about $200 in January. Most people find $300–$800 once takeout, sales, and small impulse buys are counted."}}
+]}
+</script>
+</head>
+<body>
+<div class="wrap">
+<header><nav>
+<a class="logo" href="/">👛 Penny<span>munch</span></a>
+<div class="links">
+<a href="/no-buy-january/">No Buy January</a>
+<a href="/work-hours-calculator/">Work Hours Calculator</a>
+<a href="/support.html">Support</a>
+</div>
+</nav></header>
+
+<h1>No Buy January 2027</h1>
+<p class="lede">Thirty-one days of buying only what you need. Not as punishment — as a reset. Here's how to set rules you'll actually finish, and a tracker that counts what you kept.</p>
+
+<h2>The rules</h2>
+<ul class="rules">
+<li><strong>Essentials are allowed:</strong> groceries, bills, rent, transport, medicine, pet food, and replacing something essential that breaks.</li>
+<li><strong>Non-essentials wait:</strong> clothes, gadgets, home decor, books, games, takeout, coffee runs, and anything with a "sale ends tonight" label.</li>
+<li><strong>Write your exceptions before January 1st.</strong> A birthday gift you've already committed to is fine. An exception invented in front of a checkout button is not.</li>
+<li><strong>Use the 72-hour freeze.</strong> When you want something, write it down with the date. If you still want it on February 1st, buy it with a clear head. Most items won't make the list twice.</li>
+<li><strong>Count the wins.</strong> Every skipped purchase is money kept. Seeing that number grow is what carries you through week three.</li>
+</ul>
+
+<h2>Your 31-day tracker</h2>
+<p>Tap a day to mark it: gold for a no-buy win, pale for a slip day. Slips don't reset anything — your total kept is what matters. Your marks are saved in this browser.</p>
+<div class="grid31" id="grid"></div>
+<p class="legend"><span id="summary">0 win days · 0 slip days</span></p>
+
+<h2>Why people quit by January 10th</h2>
+<p>Most no-buy challenges are built on streaks and shame: one slip and the month feels ruined, so people stop entirely. The fix is accounting, not willpower. If you kept $240 in the first nine days and then bought a $40 sweater, you didn't fail — you're still $240 ahead of doing nothing. Track the money kept and the challenge survives its first slip.</p>
+
+<h2>What to do with the money</h2>
+<p>Decide in advance, or it evaporates in February. Common targets: a credit card balance, an emergency fund starter, or one planned purchase you've frozen and still want. <a href="/work-hours-calculator/">Convert prices into work hours</a> to see what your January actually bought you.</p>
+
+<h2>Questions</h2>
+<div class="faq">
+<details><summary>What counts as essential?</summary><p>Anything you'd need to stay fed, housed, healthy, and able to work. Groceries yes, restaurant meals no. Shampoo when the bottle is empty yes, a new skincare routine no. When in doubt, freeze it for 72 hours and see if it still feels essential.</p></details>
+<details><summary>What if I slip?</summary><p>Log it, mark the day, keep going. One purchase doesn't erase the money you already kept. This is exactly why the tracker above counts win days instead of showing a streak.</p></details>
+<details><summary>How much will I actually save?</summary><p>Skipping one $6.50 coffee a day keeps about $200 in January. Add takeout twice a week and one avoided sale purchase and most people land between $300 and $800. Your number depends on your habits — counting it is the point.</p></details>
+<details><summary>Is there an app for this?</summary><p>Pennymunch is built for exactly this: log each skipped purchase in seconds, freeze impulse buys for 72 hours, and watch Munchy eat the money you didn't spend. Coming to iOS in January 2027.</p></details>
+</div>
+
+<div class="cta-row">
+<a class="btn" href="/">Meet Pennymunch</a>
+<a class="btn ghost" href="/work-hours-calculator/">Work Hours Calculator</a>
+</div>
+
+<footer>
+<div class="links">
+<a href="/">Home</a>
+<a href="/work-hours-calculator/">Work Hours Calculator</a>
+<a href="/support.html">Support</a>
+<a href="/privacy.html">Privacy</a>
+</div>
+<p>© 2026 Pennymunch. He eats the money you don't spend. 👛</p>
+</footer>
+</div>
+<script>
+(function(){
+  var grid=document.getElementById('grid'),summary=document.getElementById('summary');
+  var state={};
+  try{state=JSON.parse(localStorage.getItem('nbj2027')||'{}')}catch(e){}
+  function render(){
+    grid.innerHTML='';var wins=0,slips=0;
+    for(var d=1;d<=31;d++){
+      (function(day){
+        var el=document.createElement('div');
+        el.className='day'+(state[day]==='win'?' win':state[day]==='slip'?' slip':'');
+        el.textContent=day;
+        el.title='January '+day;
+        el.addEventListener('click',function(){
+          if(!state[day])state[day]='win';
+          else if(state[day]==='win')state[day]='slip';
+          else delete state[day];
+          try{localStorage.setItem('nbj2027',JSON.stringify(state))}catch(e){}
+          render();
+        });
+        grid.appendChild(el);
+        if(state[day]==='win')wins++;
+        if(state[day]==='slip')slips++;
+      })(d);
+    }
+    summary.textContent=wins+' win days · '+slips+' slip days'+(wins>0?' — keep going, every gold day is money kept.':'');
+  }
+  render();
+})();
+</script>
+</body>
+</html>
