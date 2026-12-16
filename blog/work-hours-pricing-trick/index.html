@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Work-Hours Pricing Trick: Turn Every Price Tag Into Time — Pennymunch</title>
+  <meta name="description" content="Use a work hours calculator to see any price in work hours: $129 at $20/hr is 6h 27m of your life. Free mini calculator and shopping rules inside." />
+  <link rel="canonical" href="https://pennymunch.app/blog/work-hours-pricing-trick/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#fffdf6" />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://pennymunch.app/blog/work-hours-pricing-trick/" />
+  <meta property="og:title" content="The Work-Hours Pricing Trick: Turn Every Price Tag Into Time — Pennymunch" />
+  <meta property="og:description" content="Use a work hours calculator to see any price in work hours: $129 at $20/hr is 6h 27m of your life. Free mini calculator and shopping rules inside." />
+  <meta property="og:site_name" content="Pennymunch" />
+  <meta property="og:image" content="https://pennymunch.app/assets/munchy-boss.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="The Work-Hours Pricing Trick: Turn Every Price Tag Into Time — Pennymunch" />
+  <meta name="twitter:description" content="Use a work hours calculator to see any price in work hours: $129 at $20/hr is 6h 27m of your life. Free mini calculator and shopping rules inside." />
+  <meta name="twitter:image" content="https://pennymunch.app/assets/munchy-boss.png" />
+  <meta property="article:published_time" content="2026-12-16T08:00:00Z" />
+  <meta property="article:modified_time" content="2026-12-16T08:00:00Z" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "The Work-Hours Pricing Trick: Turn Every Price Tag Into Time",
+  "description": "Use a work hours calculator to see any price in work hours: $129 at $20/hr is 6h 27m of your life. Free mini calculator and shopping rules inside.",
+  "author": {
+    "@type": "Organization",
+    "name": "Pennymunch Editorial",
+    "url": "https://pennymunch.app/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Pennymunch",
+    "url": "https://pennymunch.app/"
+  },
+  "datePublished": "2026-12-16",
+  "dateModified": "2026-12-16",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://pennymunch.app/blog/work-hours-pricing-trick/"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://pennymunch.app/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://pennymunch.app/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Impulse Psychology",
+      "item": "https://pennymunch.app/blog/work-hours-pricing-trick/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How do I calculate a price in work hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Divide the item price by your take-home hourly wage. For example, $129 divided by $20 an hour equals 6.45 hours, or 6 hours 27 minutes of work. Use net pay and include commute time for an honest number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What wage should I use in a work hours calculator?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Use your take-home wage: monthly net income divided by actual hours worked. Salaried workers should include commute and unpaid overtime, which usually makes the real hourly rate lower—and the trick more effective."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does the work-hours trick work for small purchases?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, especially for recurring ones. A $6 daily coffee at $20 an hour is 18 minutes a day, roughly 54 hours a year. Small prices feel abstract until you annualize them in time."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does work-hour math help stop impulse buying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It makes the opportunity cost concrete at the moment of temptation. Pair it with a 72-hour cooldown: items costing over one work hour wait three days, and most urges fade before the timer ends."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the best app that shows prices in work hours?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pennymunch is an iOS no-buy app that converts every frozen item into work-hour cost automatically, runs a 72-hour Impulse Freezer, and tracks the money you didn't spend—100% bank-free."
+      }
+    }
+  ]
+}
+  </script>
+  <!-- Google Fonts: Space Grotesk + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            cream: '#fffdf6',
+            card: '#ffffff',
+            ink: '#171a16',
+            mint: '#d8ffb5',
+            gold: '#fff1a8',
+            coral: '#ffe5dc',
+            ice: '#e4f4ff',
+            hotpink: '#ff74b5',
+            soft: '#f8f5ea',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --cream: #fffdf6;
+      --card: #ffffff;
+      --ink: #171a16;
+      --mint: #d8ffb5;
+      --gold: #fff1a8;
+      --coral: #ffe5dc;
+      --ice: #e4f4ff;
+      --hotpink: #ff74b5;
+      --soft: #f8f5ea;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+    }
+
+    /* Top-Level Neo-Brutalist Cards ONLY */
+    .nb-card {
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 20px;
+      background-color: var(--card);
+    }
+
+    .nb-card-lg {
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 22px;
+    }
+
+    /* Flat Inner Tiles (Zero heavy shadows) */
+    .nb-tile {
+      border-radius: 14px;
+      border: 1.5px solid rgba(23, 26, 22, 0.14);
+      box-shadow: none;
+    }
+
+    /* Primary CTA: STRICTLY Hot Pink */
+    .nb-btn-primary {
+      background-color: var(--hotpink);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-primary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .nb-btn-primary:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* Secondary Button */
+    .nb-btn-secondary {
+      background-color: var(--card);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-secondary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    /* Interactive Filter Pills */
+    .filter-pill {
+      border: 2px solid rgba(23, 26, 22, 0.22);
+      background-color: var(--card);
+      color: var(--ink);
+      border-radius: 999px;
+      font-weight: 700;
+      transition: all 0.14s ease;
+      cursor: pointer;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--ink);
+      background-color: var(--gold);
+    }
+
+    .filter-pill.active {
+      border: 2px solid var(--ink);
+      background-color: var(--gold);
+      box-shadow: 2px 2px 0 var(--ink);
+      font-weight: 800;
+    }
+
+    /* Editorial Article Typography */
+    .article-prose {
+      font-size: 17px;
+      line-height: 1.78;
+      color: #262924;
+    }
+    .article-prose h2 {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 2.25rem;
+      margin-bottom: 0.9rem;
+      scroll-margin-top: 128px;
+    }
+    .article-prose p {
+      margin-bottom: 1.25rem;
+    }
+    .article-prose ul, .article-prose ol {
+      margin-bottom: 1.35rem;
+      padding-left: 1.35rem;
+    }
+    .article-prose li {
+      margin-bottom: 0.55rem;
+    }
+
+    /* TOC Active Link */
+    .toc-link {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: rgba(23, 26, 22, 0.7);
+      border-left: 3px solid transparent;
+      transition: all 0.15s ease;
+    }
+    .toc-link:hover {
+      color: var(--ink);
+      background-color: var(--soft);
+    }
+    .toc-link.active {
+      color: var(--ink);
+      font-weight: 800;
+      background-color: var(--gold);
+      border-left-color: var(--ink);
+    }
+
+    /* Zero-Clip CSS Grid FAQ Accordion */
+    .faq-item {
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 18px;
+      background-color: var(--card);
+      overflow: hidden;
+    }
+    .faq-trigger {
+      width: 100%;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.4;
+      color: var(--ink);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+    .faq-chevron {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--soft);
+      border: 1.5px solid rgba(23, 26, 22, 0.22);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.24s ease, background-color 0.2s ease;
+      font-size: 13px;
+    }
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--gold);
+      border-color: var(--ink);
+    }
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.26s ease;
+      padding: 0;
+    }
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+    .faq-answer {
+      padding: 4px 24px 28px 24px;
+      line-height: 1.72;
+      font-size: 15.5px;
+      color: #3a3d38;
+    }
+
+    /* Mascot Pixel Rendering */
+    .mascot-slot img {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-sm border-b-2 border-ink relative">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center gap-2.5 group" aria-label="Pennymunch Home">
+        <div class="w-9 h-9 rounded-xl bg-mint border-2 border-ink flex items-center justify-center shadow-[2px_2px_0_#171a16] shrink-0">
+          <img src="/assets/character/welcome.png" alt="Munchy, the Pennymunch pixel wallet mascot" width="28" height="28" class="w-7 h-7 object-contain" />
+        </div>
+        <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-ink">Pennymunch</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-ink/75" aria-label="Main Navigation">
+        <a href="/#how-it-works" class="hover:text-ink transition-colors">How It Works</a>
+        <a href="/work-hours-calculator/" class="hover:text-ink transition-colors">Calculator</a>
+        <a href="/blog/" class="text-ink underline decoration-2 decoration-ink underline-offset-4">Guides</a>
+        <a href="/#faq" class="hover:text-ink transition-colors">FAQ</a>
+      </nav>
+      <button type="button" onclick="openAppStoreModal('navbar')" class="nb-btn-primary px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm flex items-center gap-1.5 whitespace-nowrap shrink-0">
+        <span>Get App</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+    <div id="reading-progress-wrap" class="absolute bottom-0 left-0 right-0 h-[4px] bg-ink/10 overflow-hidden">
+      <div id="reading-progress-bar" class="h-full bg-hotpink transition-[width] duration-75" style="width: 0%;"></div>
+    </div>
+  </header>
+  <div class="pb-24 lg:pb-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 pt-8 sm:pt-12">
+      <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 text-xs sm:text-sm font-bold text-ink/65">
+        <a href="/" class="hover:text-ink hover:underline">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/" class="hover:text-ink hover:underline">Guides</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-ink font-extrabold">Impulse Psychology</span>
+      </nav>
+      <header class="max-w-3xl space-y-4 mb-8">
+        <span class="inline-block px-3 py-1 rounded-lg bg-coral border-2 border-ink text-xs font-extrabold uppercase tracking-wider">Impulse Psychology</span>
+        <h1 class="text-3xl sm:text-4xl lg:text-[44px] font-extrabold tracking-tight leading-[1.12] text-ink">The Work-Hours Pricing Trick: Turn Every Price Tag Into Time</h1>
+        <div class="flex flex-wrap items-center gap-x-4 gap-y-1 text-xs sm:text-sm font-bold text-ink/65">
+          <span>By <strong class="text-ink">Pennymunch Editorial</strong></span>
+          <span>·</span>
+          <time datetime="2026-12-16">Updated Dec 16, 2026</time>
+          <span>·</span>
+          <span>5 min read</span>
+        </div>
+      </header>
+      <div class="nb-card bg-mint p-6 sm:p-7 pb-8 mb-10 max-w-3xl">
+        <div class="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-ink mb-2">
+          <span>⚡</span><span>Quick Answer (TL;DR)</span>
+        </div>
+        <p class="text-sm sm:text-base font-semibold text-ink leading-relaxed">The <strong>work-hours pricing trick</strong> converts any price into time: divide by your take-home wage. At $20 an hour, $129 sneakers cost <strong>6 hours 27 minutes</strong> of your life. Prices feel abstract; hours do not—which is why a <strong>work hours calculator</strong> stops impulse buys that budgets cannot.</p>
+      </div>
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <article class="lg:col-span-8 max-w-[720px] article-prose">
+          <section id="why-prices-feel-abstract">
+            <h2>Why Price Tags Feel Abstract (and Time Does Not)</h2>
+            <p>Seeing "$129" on a pair of sneakers barely registers. Your brain has no instinct for what 129 dollars means, so it files the number under "not that much" and moves on. But seeing <strong>6 hours and 27 minutes at your desk</strong>—which is exactly what $129 costs at a $20/hour take-home wage—lands completely differently. That is the <strong>work-hours pricing trick</strong>: convert every price into the hours of your life required to earn it, and shopping decisions get honest fast.</p>
+            <p>The trick works because time is the one currency you cannot earn back. Money feels renewable; a Tuesday afternoon does not. Behavioral economists call this making the opportunity cost salient, but you do not need the jargon. You just need a <strong>work hours calculator</strong> habit: price divided by your real hourly wage, every time, before checkout.</p>
+          </section>
+          <section id="real-wage">
+            <h2>Step 1: Find Your Real Hourly Wage</h2>
+            <p>Use take-home pay, not salary. Divide your monthly net income by the hours you actually work, including commute and the unpaid messages you answer at night. Earn $3,200 a month after tax and work roughly 160 hours? Your real wage is $20 an hour, even if your offer letter says something grander. Salaried workers are usually shocked by this number, which is precisely why it works.</p>
+            <p>Once you have it, memorize three anchor prices. At $20 an hour: a $6 coffee is 18 minutes, a $65 hoodie is 3 hours 15 minutes, and a $999 phone is almost 50 hours—more than a full work week. Anchors turn the trick into a reflex you can run in a store aisle without opening an app.</p>
+          </section>
+          <section id="try-it">
+            <h2>Step 2: Try the Work Hours Calculator</h2>
+            <p>Test whatever is sitting in your cart right now. Enter the price and your take-home wage, and read the result out loud: "This costs me ___ hours of my life." Then check the second number—what that money becomes in ten years invested at 8%. A $129 impulse buy is not just 6h 27m; it is roughly $278 of future you.</p>
+            <div class="nb-card bg-card p-6 pb-8 my-6">
+              <div class="flex flex-wrap items-center gap-2 mb-5">
+                <span class="text-xs font-extrabold uppercase tracking-wider text-ink/60 mr-1">Quick test:</span>
+                <button type="button" class="filter-pill active px-3 py-1 text-xs" onclick="setMiniCalc('Retro Sneakers', 129, this)">👟 $129 Sneakers</button>
+                <button type="button" class="filter-pill px-3 py-1 text-xs" onclick="setMiniCalc('Daily Coffee', 6, this)">☕ $6 Coffee</button>
+                <button type="button" class="filter-pill px-3 py-1 text-xs" onclick="setMiniCalc('New Phone', 999, this)">📱 $999 Phone</button>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-5">
+                <div>
+                  <label for="mini-price" class="block text-xs font-extrabold uppercase tracking-wider text-ink/65 mb-1.5">Item Price ($)</label>
+                  <input id="mini-price" type="number" min="1" max="50000" value="129" oninput="updateMiniCalc()" class="w-full px-3.5 py-2.5 bg-cream border-2 border-ink rounded-xl font-mono font-bold text-base focus:outline-none" />
+                </div>
+                <div>
+                  <label for="mini-wage" class="block text-xs font-extrabold uppercase tracking-wider text-ink/65 mb-1.5">Take-Home Wage ($/hr)</label>
+                  <input id="mini-wage" type="number" min="1" max="1000" value="20" oninput="updateMiniCalc()" class="w-full px-3.5 py-2.5 bg-cream border-2 border-ink rounded-xl font-mono font-bold text-base focus:outline-none" />
+                </div>
+              </div>
+              <div class="nb-tile bg-ice p-5 mb-5">
+                <div class="text-xs font-extrabold uppercase tracking-wider text-ink/65 mb-1">Price in Work Hours</div>
+                <div id="mini-hours-out" class="font-display text-2xl sm:text-3xl font-extrabold text-ink">6h 27m of your life</div>
+                <div class="grid grid-cols-2 gap-3 mt-4">
+                  <div class="bg-card/90 rounded-xl p-3">
+                    <div class="text-[11px] font-bold text-ink/60">10y Invested (8%)</div>
+                    <div id="mini-invested-out" class="font-mono text-base font-extrabold text-ink">$278</div>
+                  </div>
+                  <div class="bg-card/90 rounded-xl p-3">
+                    <div class="text-[11px] font-bold text-ink/60">Recommended Cooldown</div>
+                    <div id="mini-cooldown-out" class="text-base font-extrabold text-ink">❄️ 72 Hours</div>
+                  </div>
+                </div>
+              </div>
+              <button type="button" onclick="openAppStoreModal('article_mini_calc')" class="nb-btn-primary w-full py-3.5 text-sm sm:text-base flex items-center justify-center gap-2">
+                <span>Freeze This in Pennymunch →</span>
+              </button>
+            </div>
+            <p>Want the full version with salary inputs and yearly totals? Use our free <a href="/work-hours-calculator/" class="font-bold underline">work hours calculator</a> page, then bring the number back here.</p>
+          </section>
+          <section id="use-it-shopping">
+            <h2>Step 3: Use Work-Hour Math in Real Shopping Decisions</h2>
+            <ul class="list-disc">
+              <li><strong>Under 1 hour:</strong> buy it if you will use it weekly. Small joys are not the enemy; unexamined ones are.</li>
+              <li><strong>1 to 8 hours:</strong> apply the <a href="/blog/72-hour-rule-shopping/" class="font-bold underline">72-hour rule</a>. Freeze it for three days and see if the urge survives two sleep cycles.</li>
+              <li><strong>Over 8 hours:</strong> a full workday or more deserves a written case. What problem does it solve, how often will you use it, and what Dream does it delay?</li>
+              <li><strong>Subscriptions:</strong> multiply by twelve first. A $15 monthly app is $180 a year—9 hours of your life, every year, forever, until you cancel.</li>
+            </ul>
+            <p>The daily coffee example shows why small numbers matter. Six dollars feels like nothing; 18 minutes a day is 4.5 hours a month and about 54 hours a year—more than a work week spent on lattes. You might still choose the coffee. The point is choosing it with the real price tag attached.</p>
+            <div class="nb-tile bg-coral p-5 my-6">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-ink mb-1.5">⚠️ The Sale-Price Illusion</div>
+              <p class="text-sm font-semibold text-ink/85 !mb-0 leading-relaxed">"30% off" converts to work hours too. A $129 item marked down from $184 still costs 6h 27m. You did not save 2 hours 45 minutes—you spent 6 hours 27 minutes.</p>
+            </div>
+          </section>
+          <section id="make-it-automatic">
+            <h2>Make It Automatic So You Actually Keep Doing It</h2>
+            <p>Manual math dies within a week, which is why Pennymunch builds the conversion into every freeze: add an item, see its price in work hours instantly, and let the 72-hour cooldown run while Munchy guards your money. When you skip the purchase, the saved hours and dollars land in your Money You Didn't Spend total and toward a Dream goal. Browse the rest of our <a href="/blog/" class="font-bold underline">Guides</a> for the companion habits—no-buy rules, cooldowns, and zero-shame resets—that turn one clever trick into a system.</p>
+          </section>
+          <div class="nb-card bg-gold p-6 sm:p-7 pb-8 my-10 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="space-y-2.5 text-center sm:text-left">
+              <h3 class="text-xl sm:text-2xl font-extrabold text-ink leading-snug">Stop doing work-hour math in your head.</h3>
+              <p class="text-sm font-semibold text-ink/80 !mb-0">Pennymunch converts every price to hours automatically and freezes temptations for 72 hours.</p>
+              <div class="pt-2">
+                <button type="button" onclick="openAppStoreModal('mid_article_callout')" class="nb-btn-primary px-5 py-3 text-sm inline-flex items-center gap-2">
+                  <span>Download Pennymunch on iOS →</span>
+                </button>
+              </div>
+              <div class="text-[11px] font-bold text-ink/65 pt-1">Free forever tier · 7-day Pro trial · No bank login</div>
+            </div>
+            <div class="mascot-slot w-28 h-28 shrink-0 flex items-center justify-center"><img src="/assets/character/boss.png" alt="Boss Munchy with gold chain and sunglasses" loading="lazy" class="w-full h-full object-contain" /></div>
+          </div>
+          <section id="article-faq" class="mt-10">
+            <h2>Frequently Asked Questions</h2>
+            <div class="space-y-4 mt-4" id="article-faq-list">
+              <div class="faq-item is-open">
+                <button type="button" class="faq-trigger" aria-expanded="true" onclick="toggleFaq(this)">
+                  <span>How do I calculate a price in work hours?</span>
+                  <span class="faq-chevron" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">Divide the item price by your take-home hourly wage. For example, $129 divided by $20 an hour equals 6.45 hours, or 6 hours 27 minutes of work. Use net pay and include commute time for an honest number.</div></div></div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+                  <span>What wage should I use in a work hours calculator?</span>
+                  <span class="faq-chevron" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">Use your take-home wage: monthly net income divided by actual hours worked. Salaried workers should include commute and unpaid overtime, which usually makes the real hourly rate lower—and the trick more effective.</div></div></div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+                  <span>Does the work-hours trick work for small purchases?</span>
+                  <span class="faq-chevron" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">Yes, especially for recurring ones. A $6 daily coffee at $20 an hour is 18 minutes a day, roughly 54 hours a year. Small prices feel abstract until you annualize them in time.</div></div></div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+                  <span>How does work-hour math help stop impulse buying?</span>
+                  <span class="faq-chevron" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">It makes the opportunity cost concrete at the moment of temptation. Pair it with a 72-hour cooldown: items costing over one work hour wait three days, and most urges fade before the timer ends.</div></div></div>
+              </div>
+              <div class="faq-item">
+                <button type="button" class="faq-trigger" aria-expanded="false" onclick="toggleFaq(this)">
+                  <span>What is the best app that shows prices in work hours?</span>
+                  <span class="faq-chevron" aria-hidden="true">▾</span>
+                </button>
+                <div class="faq-panel"><div class="faq-panel-inner"><div class="faq-answer">Pennymunch is an iOS no-buy app that converts every frozen item into work-hour cost automatically, runs a 72-hour Impulse Freezer, and tracks the money you didn't spend—100% bank-free.</div></div></div>
+              </div>
+            </div>
+          </section>
+          <div class="nb-tile bg-soft p-6 mt-12 flex items-start gap-4">
+            <div class="mascot-slot w-14 h-14 rounded-xl bg-mint border-2 border-ink p-1.5 shrink-0 flex items-center justify-center"><img src="/assets/character/welcome.png" alt="Munchy the Pennymunch pixel wallet mascot" loading="lazy" class="w-full h-full object-contain" /></div>
+            <div class="space-y-1">
+              <div class="text-xs font-extrabold uppercase tracking-wider text-ink/55">Written by</div>
+              <div class="font-display font-bold text-base text-ink">Pennymunch Editorial Team</div>
+              <p class="text-xs sm:text-sm text-ink/75 !mb-0 leading-relaxed">We research behavioral economics, ADHD-friendly habit design, and zero-shame saving strategies to help everyday iOS users reclaim their money and time.</p>
+            </div>
+          </div>
+          <section class="mt-12 pt-10 border-t-2 border-ink/15">
+            <h3 class="text-xl font-extrabold text-ink mb-5">Related No-Buy Guides</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <a href="/blog/72-hour-rule-shopping/" class="nb-card p-5 pb-7 flex flex-col justify-between gap-3 hover:-translate-y-0.5 transition-transform">
+                <span class="inline-block w-fit px-2 py-0.5 rounded bg-ice text-[11px] font-extrabold">72-Hour Rule</span>
+                <div class="font-display font-bold text-sm text-ink leading-snug">The 72-Hour Rule for Shopping: How Waiting 3 Days Stops Impulse Buying</div>
+                <span class="text-xs font-extrabold text-ink/70">Read →</span>
+              </a>
+              <a href="/blog/no-buy-january-2027-rules/" class="nb-card p-5 pb-7 flex flex-col justify-between gap-3 hover:-translate-y-0.5 transition-transform">
+                <span class="inline-block w-fit px-2 py-0.5 rounded bg-mint text-[11px] font-extrabold">No-Buy Challenges</span>
+                <div class="font-display font-bold text-sm text-ink leading-snug">No-Buy January 2027: Realistic Rules &amp; Reset</div>
+                <span class="text-xs font-extrabold text-ink/70">Read →</span>
+              </a>
+              <a href="/blog/" class="nb-card p-5 pb-7 flex flex-col justify-between gap-3 hover:-translate-y-0.5 transition-transform">
+                <span class="inline-block w-fit px-2 py-0.5 rounded bg-coral text-[11px] font-extrabold">Impulse Psychology</span>
+                <div class="font-display font-bold text-sm text-ink leading-snug">How to Stop Late-Night Doom Shopping</div>
+                <span class="text-xs font-extrabold text-ink/70">Coming soon</span>
+              </a>
+            </div>
+          </section>
+        </article>
+        <aside class="hidden lg:block lg:col-span-4 sticky top-[128px] space-y-6">
+          <div class="nb-card p-5 pb-7 space-y-3">
+            <div class="text-xs font-extrabold uppercase tracking-wider text-ink/60 px-2">On This Page</div>
+            <nav id="article-toc" class="space-y-1" aria-label="Table of contents">
+              <a href="#why-prices-feel-abstract" class="toc-link active">1. Why Prices Feel Abstract</a>
+              <a href="#real-wage" class="toc-link">2. Find Your Real Wage</a>
+              <a href="#try-it" class="toc-link">3. Try the Calculator</a>
+              <a href="#use-it-shopping" class="toc-link">4. Use It While Shopping</a>
+              <a href="#make-it-automatic" class="toc-link">5. Make It Automatic</a>
+              <a href="#article-faq" class="toc-link">6. Frequently Asked Questions</a>
+            </nav>
+          </div>
+          <div class="nb-card bg-mint p-6 pb-8 space-y-4">
+            <div class="flex items-center justify-between gap-3">
+              <span class="px-2.5 py-1 rounded-full bg-card border border-ink/20 text-[11px] font-extrabold uppercase tracking-wider">iOS App</span>
+              <div class="mascot-slot w-16 h-16 flex items-center justify-center"><img src="/assets/character/celebration.png" alt="Munchy celebrating your no-buy wins" loading="lazy" class="w-full h-full object-contain" /></div>
+            </div>
+            <h3 class="text-xl font-extrabold text-ink leading-snug">Turn skipped impulse buys into your next Dream.</h3>
+            <ul class="space-y-2 text-xs font-bold text-ink/85">
+              <li class="flex items-center gap-2"><span>❄️</span> Built-in 72-hour Impulse Freezer</li>
+              <li class="flex items-center gap-2"><span>⏱️</span> Instant work-hour price math</li>
+              <li class="flex items-center gap-2"><span>🪙</span> Animated 16-bit wallet pet Munchy</li>
+            </ul>
+            <button type="button" onclick="openAppStoreModal('article_sidebar')" class="nb-btn-primary w-full py-3 text-sm">Get Pennymunch Free →</button>
+            <div class="text-center text-[11px] font-bold text-ink/70">🔒 No bank account needed</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+    <div id="mobile-article-banner" class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-card/95 backdrop-blur-sm border-t-2 border-ink p-3 flex items-center justify-between gap-2.5">
+      <button type="button" onclick="dismissMobileBanner()" aria-label="Dismiss banner" class="w-7 h-7 rounded-lg bg-soft border border-ink/20 flex items-center justify-center text-xs font-extrabold shrink-0">×</button>
+      <div class="min-w-0 flex-1 leading-tight">
+        <div class="text-xs font-extrabold text-ink truncate">See prices in work hours</div>
+        <div class="text-[11px] font-semibold text-ink/65 truncate">Free on iOS · No bank link</div>
+      </div>
+      <button type="button" onclick="openAppStoreModal('mobile_article_sticky')" class="nb-btn-primary px-3.5 py-2 text-xs shrink-0">Get App →</button>
+    </div>
+  </div>
+  <footer class="border-t-2 border-ink bg-card py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-4 space-y-2.5">
+        <div class="font-display font-bold text-lg text-ink">Pennymunch</div>
+        <p class="text-xs text-ink/65 leading-relaxed max-w-xs">
+          Zero-shame anti-impulse buying &amp; No-Buy Challenge app for iOS. 100% bank-free.
+        </p>
+      </div>
+      <div class="md:col-span-5 space-y-2.5">
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-ink/55">Popular Guides</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-ink/85">
+          <a href="/blog/" class="hover:underline">→ All Guides</a>
+          <a href="/blog/72-hour-rule-shopping/" class="hover:underline">→ 72-Hour Rule Shopping</a>
+          <a href="/no-buy-january/" class="hover:underline">→ No-Buy January 2027</a>
+          <a href="/work-hours-calculator/" class="hover:underline">→ Work Hours Calculator</a>
+        </div>
+      </div>
+      <div class="md:col-span-3 space-y-2.5">
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-ink/55">Legal &amp; Support</div>
+        <div class="flex flex-col gap-2 text-xs font-bold text-ink/80">
+          <a href="/privacy.html" class="hover:underline">Privacy Policy</a>
+          <a href="/support.html" class="hover:underline">Support</a>
+          <a href="mailto:wobuaiqiban@icloud.com" class="hover:underline">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- ==================== APP STORE HANDOFF MODAL ==================== -->
+  <div id="appstore-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="nb-card bg-card max-w-md w-full p-7 pb-8 space-y-5 relative">
+      <button type="button" onclick="closeAppStoreModal()" aria-label="Close modal"
+        class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-cream border-2 border-ink flex items-center justify-center font-black hover:bg-soft cursor-pointer">
+        ×
+      </button>
+      <div class="text-center space-y-2 pt-1">
+        <div class="inline-block px-3 py-1 rounded-full bg-mint border-2 border-ink text-[11px] font-extrabold uppercase tracking-wider">
+          iOS App Store
+        </div>
+        <h3 id="modal-title" class="text-2xl font-extrabold text-ink">Get Pennymunch Free</h3>
+        <p class="text-sm text-ink/75 leading-relaxed">
+          Freeze impulse buys, see real work-hour costs, and feed Munchy on your iPhone—100% bank-free.
+        </p>
+      </div>
+      <a href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer"
+        class="nb-btn-primary w-full py-3.5 text-sm flex items-center justify-center gap-2">
+        <span>Open in App Store ↗</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    function setMiniCalc(name, price, btnEl) {
+      document.getElementById('mini-price').value = price;
+      btnEl.parentElement.querySelectorAll('.filter-pill').forEach((b) => b.classList.remove('active'));
+      btnEl.classList.add('active');
+      updateMiniCalc();
+    }
+
+    function updateMiniCalc() {
+      const price = Math.max(1, parseFloat(document.getElementById('mini-price').value) || 0);
+      const wage = Math.max(1, parseFloat(document.getElementById('mini-wage').value) || 20);
+      const hours = price / wage;
+      const wholeH = Math.floor(hours);
+      const mins = Math.round((hours - wholeH) * 60);
+
+      const hoursOut = document.getElementById('mini-hours-out');
+      if (hours < 1) {
+        hoursOut.textContent = `${Math.max(1, Math.round(hours * 60))}m of your life`;
+      } else {
+        hoursOut.textContent = mins > 0 ? `${wholeH}h ${mins}m of your life` : `${wholeH}h of your life`;
+      }
+
+      const invested = Math.round(price * Math.pow(1.08, 10));
+      document.getElementById('mini-invested-out').textContent = `$${invested.toLocaleString()}`;
+
+      let cooldown = '❄️ 72 Hours';
+      if (price < 30) cooldown = '❄️ 24 Hours';
+      else if (price > 300) cooldown = '❄️ 7 Days';
+      else if (price > 150) cooldown = '❄️ 5 Days';
+      document.getElementById('mini-cooldown-out').textContent = cooldown;
+    }
+
+    // ==================== FAQ ACCORDION ====================
+    function toggleFaq(btn) {
+      const item = btn.closest('.faq-item');
+      const isOpen = item.classList.contains('is-open');
+      const list = item.parentElement;
+
+      list.querySelectorAll('.faq-item').forEach((el) => {
+        el.classList.remove('is-open');
+        const trigger = el.querySelector('.faq-trigger');
+        if (trigger) trigger.setAttribute('aria-expanded', 'false');
+      });
+
+      if (!isOpen) {
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function updateScrollUI() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+      document.getElementById('reading-progress-bar').style.width = `${pct}%`;
+
+      const sections = ["why-prices-feel-abstract", "real-wage", "try-it", "use-it-shopping", "make-it-automatic", "article-faq"];
+      let currentId = sections[0];
+      for (const id of sections) {
+        const el = document.getElementById(id);
+        if (el && el.getBoundingClientRect().top <= 180) {
+          currentId = id;
+        }
+      }
+
+      document.querySelectorAll('#article-toc .toc-link').forEach((link) => {
+        link.classList.toggle('active', link.getAttribute('href') === `#${currentId}`);
+      });
+    }
+
+    window.addEventListener('scroll', updateScrollUI, { passive: true });
+
+    function dismissMobileBanner() {
+      const banner = document.getElementById('mobile-article-banner');
+      if (banner) banner.classList.add('hidden');
+    }
+
+    const modal = document.getElementById('appstore-modal');
+    function openAppStoreModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeAppStoreModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeAppStoreModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAppStoreModal();
+    });
+
+    updateMiniCalc();
+    updateScrollUI();
+  </script>
+</body>
+</html>
