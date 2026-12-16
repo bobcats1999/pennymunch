@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guides: No-Buy Playbook &amp; Anti-Impulse Buying Tips — Pennymunch</title>
+  <meta name="description" content="Practical, zero-shame guides for No-Buy Challenges, the 72-hour rule, and stopping impulse spending—without spreadsheets or bank logins." />
+  <link rel="canonical" href="https://pennymunch.app/blog/" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta name="theme-color" content="#fffdf6" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://pennymunch.app/blog/" />
+  <meta property="og:title" content="Guides: No-Buy Playbook &amp; Anti-Impulse Buying Tips — Pennymunch" />
+  <meta property="og:description" content="Practical, zero-shame guides for No-Buy Challenges, the 72-hour rule, and stopping impulse spending—without spreadsheets or bank logins." />
+  <meta property="og:site_name" content="Pennymunch" />
+  <meta property="og:image" content="https://pennymunch.app/assets/munchy-boss.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Guides: No-Buy Playbook &amp; Anti-Impulse Buying Tips — Pennymunch" />
+  <meta name="twitter:description" content="Practical, zero-shame guides for No-Buy Challenges, the 72-hour rule, and stopping impulse spending—without spreadsheets or bank logins." />
+  <meta name="twitter:image" content="https://pennymunch.app/assets/munchy-boss.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Pennymunch Guides: No-Buy Playbook & Anti-Impulse Buying",
+    "url": "https://pennymunch.app/blog/",
+    "publisher": { "@type": "Organization", "name": "Pennymunch", "url": "https://pennymunch.app/" }
+  }
+  </script>
+  <!-- Google Fonts: Space Grotesk + Plus Jakarta Sans + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            cream: '#fffdf6',
+            card: '#ffffff',
+            ink: '#171a16',
+            mint: '#d8ffb5',
+            gold: '#fff1a8',
+            coral: '#ffe5dc',
+            ice: '#e4f4ff',
+            hotpink: '#ff74b5',
+            soft: '#f8f5ea',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --cream: #fffdf6;
+      --card: #ffffff;
+      --ink: #171a16;
+      --mint: #d8ffb5;
+      --gold: #fff1a8;
+      --coral: #ffe5dc;
+      --ice: #e4f4ff;
+      --hotpink: #ff74b5;
+      --soft: #f8f5ea;
+    }
+
+    body {
+      background-color: var(--cream);
+      color: var(--ink);
+      font-family: 'Plus Jakarta Sans', Inter, system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Space Grotesk', system-ui, sans-serif;
+    }
+
+    /* Top-Level Neo-Brutalist Cards ONLY */
+    .nb-card {
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 20px;
+      background-color: var(--card);
+    }
+
+    .nb-card-lg {
+      border: 3px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 22px;
+    }
+
+    /* Flat Inner Tiles (Zero heavy shadows) */
+    .nb-tile {
+      border-radius: 14px;
+      border: 1.5px solid rgba(23, 26, 22, 0.14);
+      box-shadow: none;
+    }
+
+    /* Primary CTA: STRICTLY Hot Pink */
+    .nb-btn-primary {
+      background-color: var(--hotpink);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-primary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 5px 5px 0 var(--ink);
+    }
+
+    .nb-btn-primary:active {
+      transform: translate(3px, 3px);
+      box-shadow: 1px 1px 0 var(--ink);
+    }
+
+    /* Secondary Button */
+    .nb-btn-secondary {
+      background-color: var(--card);
+      color: var(--ink);
+      border: 2.5px solid var(--ink);
+      box-shadow: 3px 3px 0 var(--ink);
+      border-radius: 14px;
+      font-weight: 800;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+
+    .nb-btn-secondary:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 4px 0 var(--ink);
+    }
+
+    /* Interactive Filter Pills */
+    .filter-pill {
+      border: 2px solid rgba(23, 26, 22, 0.22);
+      background-color: var(--card);
+      color: var(--ink);
+      border-radius: 999px;
+      font-weight: 700;
+      transition: all 0.14s ease;
+      cursor: pointer;
+    }
+
+    .filter-pill:hover {
+      border-color: var(--ink);
+      background-color: var(--gold);
+    }
+
+    .filter-pill.active {
+      border: 2px solid var(--ink);
+      background-color: var(--gold);
+      box-shadow: 2px 2px 0 var(--ink);
+      font-weight: 800;
+    }
+
+    /* Editorial Article Typography */
+    .article-prose {
+      font-size: 17px;
+      line-height: 1.78;
+      color: #262924;
+    }
+    .article-prose h2 {
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-top: 2.25rem;
+      margin-bottom: 0.9rem;
+      scroll-margin-top: 128px;
+    }
+    .article-prose p {
+      margin-bottom: 1.25rem;
+    }
+    .article-prose ul, .article-prose ol {
+      margin-bottom: 1.35rem;
+      padding-left: 1.35rem;
+    }
+    .article-prose li {
+      margin-bottom: 0.55rem;
+    }
+
+    /* TOC Active Link */
+    .toc-link {
+      display: block;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: rgba(23, 26, 22, 0.7);
+      border-left: 3px solid transparent;
+      transition: all 0.15s ease;
+    }
+    .toc-link:hover {
+      color: var(--ink);
+      background-color: var(--soft);
+    }
+    .toc-link.active {
+      color: var(--ink);
+      font-weight: 800;
+      background-color: var(--gold);
+      border-left-color: var(--ink);
+    }
+
+    /* Zero-Clip CSS Grid FAQ Accordion */
+    .faq-item {
+      border: 2.5px solid var(--ink);
+      box-shadow: 4px 4px 0 var(--ink);
+      border-radius: 18px;
+      background-color: var(--card);
+      overflow: hidden;
+    }
+    .faq-trigger {
+      width: 100%;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      text-align: left;
+      font-weight: 800;
+      font-size: 16px;
+      line-height: 1.4;
+      color: var(--ink);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+    .faq-chevron {
+      width: 28px;
+      height: 28px;
+      border-radius: 999px;
+      background: var(--soft);
+      border: 1.5px solid rgba(23, 26, 22, 0.22);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.24s ease, background-color 0.2s ease;
+      font-size: 13px;
+    }
+    .faq-item.is-open .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--gold);
+      border-color: var(--ink);
+    }
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.26s ease;
+      padding: 0;
+    }
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+    .faq-panel-inner {
+      overflow: hidden;
+    }
+    .faq-answer {
+      padding: 4px 24px 28px 24px;
+      line-height: 1.72;
+      font-size: 15.5px;
+      color: #3a3d38;
+    }
+
+    /* Mascot Pixel Rendering */
+    .mascot-slot img {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      object-fit: contain;
+      mix-blend-mode: multiply;
+    }
+  </style>
+</head>
+<body class="antialiased">
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur-sm border-b-2 border-ink relative">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="flex items-center gap-2.5 group" aria-label="Pennymunch Home">
+        <div class="w-9 h-9 rounded-xl bg-mint border-2 border-ink flex items-center justify-center shadow-[2px_2px_0_#171a16] shrink-0">
+          <img src="/assets/character/welcome.png" alt="Munchy, the Pennymunch pixel wallet mascot" width="28" height="28" class="w-7 h-7 object-contain" />
+        </div>
+        <span class="font-display font-bold text-lg sm:text-xl tracking-tight text-ink">Pennymunch</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-bold text-ink/75" aria-label="Main Navigation">
+        <a href="/#how-it-works" class="hover:text-ink transition-colors">How It Works</a>
+        <a href="/work-hours-calculator/" class="hover:text-ink transition-colors">Calculator</a>
+        <a href="/blog/" class="text-ink underline decoration-2 decoration-ink underline-offset-4">Guides</a>
+        <a href="/#faq" class="hover:text-ink transition-colors">FAQ</a>
+      </nav>
+      <button type="button" onclick="openAppStoreModal('navbar')" class="nb-btn-primary px-3 py-1.5 sm:px-4 sm:py-2 text-xs sm:text-sm flex items-center gap-1.5 whitespace-nowrap shrink-0">
+        <span>Get App</span>
+        <span aria-hidden="true">→</span>
+      </button>
+    </div>
+  </header>
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 py-12 sm:py-16 space-y-12">
+      <!-- Blog Hub Header -->
+      <div class="max-w-2xl space-y-3">
+        <div class="inline-block px-3 py-1 rounded-full bg-gold border-2 border-ink text-[11px] font-extrabold uppercase tracking-wider">
+          Updated 3× Every Week
+        </div>
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-ink">
+          The Pennymunch Playbook
+        </h1>
+        <p class="text-base sm:text-lg text-ink/75 leading-relaxed">
+          Practical, zero-shame guides for No-Buy Challenges, the 72-Hour Rule, and stopping impulse spending—without spreadsheets or bank logins.
+        </p>
+      </div>
+
+      <!-- Featured Pillar Guide Card (2-Column Mint Green Split) -->
+      <section class="nb-card-lg bg-mint p-7 sm:p-9 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <div class="flex flex-wrap items-center gap-2.5 text-xs font-extrabold">
+            <span class="px-3 py-1 rounded-full bg-ink text-cream uppercase tracking-wider">Pillar Guide</span>
+            <span class="px-2.5 py-1 rounded-lg bg-card border border-ink/20">72-Hour Rule</span>
+            <span class="text-ink/70">Updated Dec 15, 2026 · 6 min read</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-ink leading-tight">
+            The 72-Hour Rule for Shopping: How Waiting 3 Days Stops Impulse Buying
+          </h2>
+          <p class="text-sm sm:text-base text-ink/80 leading-relaxed max-w-2xl">
+            Discover why emotional urges peak and collapse within 72 hours, calculate the real work-hour cost of any cart item, and learn how to automate your cooldowns.
+          </p>
+          <div class="pt-1">
+            <button type="button" class="nb-btn-primary px-6 py-3.5 text-sm inline-flex items-center gap-2">
+              <span>Read Pillar Guide</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+        <div class="lg:col-span-4 flex flex-col items-center justify-center">
+          <div class="mascot-slot w-36 h-36 sm:w-40 sm:h-40 flex items-center justify-center"><img src="/assets/character/welcome.gif" alt="Munchy the pixel wallet pet waving hello" loading="lazy" class="w-full h-full object-contain" /></div>
+          <span class="mt-2 px-3 py-1 rounded-full bg-card/90 border border-ink/15 text-[11px] font-extrabold text-ink">
+            Munchy's #1 Anti-Impulse Rule
+          </span>
+        </div>
+      </section>
+
+      <!-- Working Category Filter Bar -->
+      <div class="space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <div class="flex flex-wrap gap-2" id="hub-filter-bar" role="group" aria-label="Filter all blog articles">
+            <button type="button" class="filter-pill active px-3.5 py-1.5 text-xs sm:text-sm" data-cat="all">All (6)</button>
+            <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="no-buy">No-Buy Challenges</button>
+            <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="72-hour">72-Hour Rule</button>
+            <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="psychology">Impulse Psychology</button>
+            <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="adhd">ADHD &amp; Money</button>
+          </div>
+          <div id="hub-count-label" class="text-xs font-mono font-bold text-ink/60">Showing 6 guides</div>
+        </div>
+
+        <!-- 6 Realistic SEO Articles Grid -->
+        <div id="hub-articles-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Populated cleanly via JS so filtering is instant and DRY -->
+        </div>
+      </div>
+
+      <!-- Bottom App Store Conversion Banner -->
+      <section class="nb-card-lg bg-gold p-7 sm:p-10 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div class="space-y-3 max-w-xl">
+          <div class="inline-block px-3 py-1 rounded-full bg-card border-2 border-ink text-[11px] font-extrabold uppercase tracking-wider">
+            iOS App · 100% Bank-Free
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-ink">
+            Ready to put these guides on autopilot?
+          </h2>
+          <p class="text-sm sm:text-base text-ink/80 leading-relaxed">
+            Turn every skipped impulse buy into reclaimed work hours and feed Munchy on your iPhone Home Screen. Free forever tier + 7-day Pro trial.
+          </p>
+          <div class="pt-1">
+            <button type="button" onclick="openAppStoreModal('blog_hub_banner')" class="nb-btn-primary px-6 py-3.5 text-sm inline-flex items-center gap-2">
+              <span>Download Pennymunch on iOS →</span>
+            </button>
+          </div>
+        </div>
+        <div class="mascot-slot w-32 h-32 shrink-0 flex items-center justify-center"><img src="/assets/character/boss.png" alt="Boss Munchy with gold chain and sunglasses" loading="lazy" class="w-full h-full object-contain" /></div>
+      </section>
+    </main>
+  
+  <footer class="border-t-2 border-ink bg-card py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid grid-cols-1 md:grid-cols-12 gap-8">
+      <div class="md:col-span-4 space-y-2.5">
+        <div class="font-display font-bold text-lg text-ink">Pennymunch</div>
+        <p class="text-xs text-ink/65 leading-relaxed max-w-xs">
+          Zero-shame anti-impulse buying &amp; No-Buy Challenge app for iOS. 100% bank-free.
+        </p>
+      </div>
+      <div class="md:col-span-5 space-y-2.5">
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-ink/55">Popular Guides</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-ink/85">
+          <a href="/blog/" class="hover:underline">→ All Guides</a>
+          <a href="/blog/72-hour-rule-shopping/" class="hover:underline">→ 72-Hour Rule Shopping</a>
+          <a href="/no-buy-january/" class="hover:underline">→ No-Buy January 2027</a>
+          <a href="/work-hours-calculator/" class="hover:underline">→ Work Hours Calculator</a>
+        </div>
+      </div>
+      <div class="md:col-span-3 space-y-2.5">
+        <div class="text-[11px] font-extrabold uppercase tracking-wider text-ink/55">Legal &amp; Support</div>
+        <div class="flex flex-col gap-2 text-xs font-bold text-ink/80">
+          <a href="/privacy.html" class="hover:underline">Privacy Policy</a>
+          <a href="/support.html" class="hover:underline">Support</a>
+          <a href="mailto:wobuaiqiban@icloud.com" class="hover:underline">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- ==================== APP STORE HANDOFF MODAL ==================== -->
+  <div id="appstore-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-ink/60 backdrop-blur-xs p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="nb-card bg-card max-w-md w-full p-7 pb-8 space-y-5 relative">
+      <button type="button" onclick="closeAppStoreModal()" aria-label="Close modal"
+        class="absolute top-4 right-4 w-9 h-9 rounded-xl bg-cream border-2 border-ink flex items-center justify-center font-black hover:bg-soft cursor-pointer">
+        ×
+      </button>
+      <div class="text-center space-y-2 pt-1">
+        <div class="inline-block px-3 py-1 rounded-full bg-mint border-2 border-ink text-[11px] font-extrabold uppercase tracking-wider">
+          iOS App Store
+        </div>
+        <h3 id="modal-title" class="text-2xl font-extrabold text-ink">Get Pennymunch Free</h3>
+        <p class="text-sm text-ink/75 leading-relaxed">
+          Freeze impulse buys with the 72-hour rule, see real work-hour costs, and feed Munchy on your iPhone—100% bank-free.
+        </p>
+      </div>
+      <a href="https://apps.apple.com/" target="_blank" rel="noopener noreferrer"
+        class="nb-btn-primary w-full py-3.5 text-sm flex items-center justify-center gap-2">
+        <span>Open in App Store ↗</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    const BLOG_POSTS = [
+      {
+        cat: '72-hour',
+        catLabel: '72-Hour Rule',
+        catBg: 'bg-ice',
+        readTime: '6 min read',
+        date: 'Dec 15, 2026',
+        title: 'The 72-Hour Rule for Shopping: How Waiting 3 Days Stops Impulse Buying',
+        excerpt: 'Why a 3-day cooldown collapses the shopping dopamine spike—and how to automate it without messy Notes lists.',
+        url: '/blog/72-hour-rule-shopping/'
+      },
+      {
+        cat: 'no-buy',
+        catLabel: 'No-Buy Challenges',
+        catBg: 'bg-mint',
+        readTime: '7 min read',
+        date: 'Dec 13, 2026',
+        title: 'No-Buy January 2027: Realistic Rules, Allowed List & Zero-Shame Reset',
+        excerpt: 'Most No-Spend Challenges fail by Day 9 because the rules are too rigid. Copy this flexible 3-tier framework instead.',
+        url: '/no-buy-january/'
+      },
+      {
+        cat: 'adhd',
+        catLabel: 'ADHD & Money',
+        catBg: 'bg-gold',
+        readTime: '5 min read',
+        date: 'Dec 11, 2026',
+        title: 'ADHD Impulse Buying: Why Spreadsheets Fail (and What Actually Works)',
+        excerpt: 'How instant visual rewards, work-hour math, and a 16-bit pocket pet replace the late-night checkout rush.',
+        comingSoon: true
+      },
+      {
+        cat: 'psychology',
+        catLabel: 'Impulse Psychology',
+        catBg: 'bg-coral',
+        readTime: '6 min read',
+        date: 'Dec 8, 2026',
+        title: 'How to Stop Late-Night Doom Shopping in 3 Simple Steps',
+        excerpt: 'Decision fatigue peaks after 9 PM. Learn how to build friction before checkout without deleting every shopping app.',
+        comingSoon: true
+      },
+      {
+        cat: 'no-buy',
+        catLabel: 'No-Buy Challenges',
+        catBg: 'bg-mint',
+        readTime: '8 min read',
+        date: 'Dec 6, 2026',
+        title: 'Low-Buy Year vs. No-Buy Year: Which Challenge Fits Your Life?',
+        excerpt: 'Compare rules, expected yearly savings, and how to turn skipped treats into a funded Japan trip or emergency fund.',
+        comingSoon: true
+      },
+      {
+        cat: 'psychology',
+        catLabel: 'Impulse Psychology',
+        catBg: 'bg-coral',
+        readTime: '5 min read',
+        date: 'Dec 4, 2026',
+        title: 'The Work-Hours Pricing Trick: Turn Every Price Tag Into Time',
+        excerpt: 'Seeing "$129" feels abstract. Seeing "6 hours and 27 minutes at your desk" changes how you shop forever.',
+        url: '/work-hours-calculator/'
+      }
+    ];
+
+    function renderHubArticles(filterCat = 'all') {
+      const grid = document.getElementById('hub-articles-grid');
+      const countLabel = document.getElementById('hub-count-label');
+      const filtered = filterCat === 'all' ? BLOG_POSTS : BLOG_POSTS.filter((p) => p.cat === filterCat);
+
+      countLabel.textContent = `Showing ${filtered.length} guide${filtered.length === 1 ? '' : 's'}`;
+      grid.innerHTML = filtered
+        .map(
+          (post) => `
+          <article class="nb-card p-6 pb-8 flex flex-col justify-between gap-5">
+            <div class="space-y-3.5">
+              <div class="flex items-center justify-between gap-2 text-xs font-bold">
+                <span class="px-2.5 py-1 rounded-lg ${post.catBg} border border-ink/20 font-extrabold text-ink">${post.catLabel}</span>
+                <span class="text-ink/60">${post.readTime}</span>
+              </div>
+              <h3 class="text-lg sm:text-xl font-extrabold leading-snug text-ink">
+                ${post.comingSoon ? post.title : `<a href="${post.url}" class="hover:underline">${post.title}</a>`}
+              </h3>
+              <p class="text-sm text-ink/75 leading-relaxed">${post.excerpt}</p>
+            </div>
+            <div class="pt-4 border-t border-ink/10 flex items-center justify-between text-xs font-bold">
+              <span class="text-ink/55">${post.date}</span>
+              ${post.comingSoon ? '<span class="px-2.5 py-1 rounded-lg bg-soft border border-ink/20 text-ink/60">Coming soon</span>' : `<a href="${post.url}" class="text-ink font-extrabold hover:underline">Read Guide →</a>`}
+            </div>
+          </article>
+        `
+        )
+        .join('');
+    }
+
+    document.querySelectorAll('#hub-filter-bar .filter-pill').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#hub-filter-bar .filter-pill').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderHubArticles(btn.dataset.cat);
+      });
+    });
+
+    const modal = document.getElementById('appstore-modal');
+    function openAppStoreModal() {
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeAppStoreModal() {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeAppStoreModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeAppStoreModal();
+    });
+
+    renderHubArticles('all');
+  </script>
+</body>
+</html>
