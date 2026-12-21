@@ -354,13 +354,13 @@
       <div class="space-y-6">
         <div class="flex flex-wrap items-center justify-between gap-4">
           <div class="flex flex-wrap gap-2" id="hub-filter-bar" role="group" aria-label="Filter all blog articles">
-            <button type="button" class="filter-pill active px-3.5 py-1.5 text-xs sm:text-sm" data-cat="all">All (7)</button>
+            <button type="button" class="filter-pill active px-3.5 py-1.5 text-xs sm:text-sm" data-cat="all">All (12)</button>
             <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="no-buy">No-Buy Challenges</button>
             <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="72-hour">72-Hour Rule</button>
             <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="psychology">Impulse Psychology</button>
             <button type="button" class="filter-pill px-3.5 py-1.5 text-xs sm:text-sm" data-cat="adhd">ADHD &amp; Money</button>
           </div>
-          <div id="hub-count-label" class="text-xs font-mono font-bold text-ink/60">Showing 7 guides</div>
+          <div id="hub-count-label" class="text-xs font-mono font-bold text-ink/60">Showing 12 guides</div>
         </div>
 
         <!-- 6 Realistic SEO Articles Grid -->
@@ -404,6 +404,8 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-bold text-ink/85">
           <a href="/blog/" class="hover:underline">→ All Guides</a>
           <a href="/best-no-buy-apps/" class="hover:underline">→ Best No-Buy Apps Compared</a>
+          <a href="/best-no-spend-challenge-apps/" class="hover:underline">→ Best No-Spend Challenge Apps</a>
+          <a href="/app-that-tracks-money-you-didnt-spend/" class="hover:underline">→ Track Money You Didn't Spend</a>
           <a href="/blog/72-hour-rule-shopping/" class="hover:underline">→ 72-Hour Rule Shopping</a>
           <a href="/no-buy-january/" class="hover:underline">→ No-Buy January 2027</a>
           <a href="/work-hours-calculator/" class="hover:underline">→ Work Hours Calculator</a>
@@ -444,6 +446,56 @@
 
   <script>
     const BLOG_POSTS = [
+      {
+        cat: 'no-buy',
+        catLabel: 'No-Buy Challenges',
+        catBg: 'bg-mint',
+        readTime: '6 min read',
+        date: 'Dec 21, 2026',
+        title: 'No Spend January Weekends: Plan the Five Weekends of January 2027 First',
+        excerpt: 'January 2027 starts on a Friday and ends on a Sunday — five weekends, ten weekend days. One free anchor each, a social rule, and a Friday transfer.',
+        url: '/blog/no-spend-january-weekends/'
+      },
+      {
+        cat: 'no-buy',
+        catLabel: 'No-Buy Challenges',
+        catBg: 'bg-mint',
+        readTime: '7 min read',
+        date: 'Dec 21, 2026',
+        title: 'The Best No-Spend Challenge Apps for iPhone: 6 Compared Honestly',
+        excerpt: 'A nightly check-in, a game, or a running total? Six challenge apps with US prices and ratings checked December 21 — including ours, clearly labelled.',
+        url: '/best-no-spend-challenge-apps/'
+      },
+      {
+        cat: 'psychology',
+        catLabel: 'Impulse Psychology',
+        catBg: 'bg-coral',
+        readTime: '6 min read',
+        date: 'Dec 21, 2026',
+        title: "An App That Tracks the Money You Didn't Spend: 5 Honest Options",
+        excerpt: 'Estimated skips or real prices? How Cartless, mallow, SpendZero, NoBuy and Pennymunch count the money that never left.',
+        url: '/app-that-tracks-money-you-didnt-spend/'
+      },
+      {
+        cat: 'no-buy',
+        catLabel: 'No-Buy Challenges',
+        catBg: 'bg-mint',
+        readTime: '6 min read',
+        date: 'Dec 18, 2026',
+        title: 'No Spend January Gift Cards: The Loophole That Quietly Breaks Your Challenge',
+        excerpt: 'A $50 gift card that turns into an $83 checkout is not free money. Sort essentials from fun cards and ban top-ups before January 1.',
+        url: '/blog/no-spend-january-gift-cards/'
+      },
+      {
+        cat: 'psychology',
+        catLabel: 'Impulse Psychology',
+        catBg: 'bg-coral',
+        readTime: '6 min read',
+        date: 'Dec 18, 2026',
+        title: 'Subscription Audit Checklist: Find the Renewals You Forgot You Had',
+        excerpt: 'Check thirteen months of statements, not one. Four places to look, keep/pause/cancel in one sitting, before January renewals hit.',
+        url: '/blog/subscription-audit-checklist/'
+      },
       {
         cat: 'no-buy',
         catLabel: 'No-Buy Challenges',
@@ -498,11 +550,11 @@
         cat: 'no-buy',
         catLabel: 'No-Buy Challenges',
         catBg: 'bg-mint',
-        readTime: '8 min read',
-        date: 'Dec 6, 2026',
-        title: 'Low-Buy Year vs. No-Buy Year: Which Challenge Fits Your Life?',
-        excerpt: 'Compare rules, expected yearly savings, and how to turn skipped treats into a funded Japan trip or emergency fund.',
-        comingSoon: true
+        readTime: '6 min read',
+        date: 'Dec 18, 2026',
+        title: 'Low Buy Year 2027: Realistic Rules You Can Actually Finish',
+        excerpt: 'A low-buy year only polices the two to four categories that actually leak. Rules, exceptions and a payday transfer that make it finishable.',
+        url: '/blog/low-buy-year-rules/'
       },
       {
         cat: 'psychology',
