@@ -1,0 +1,32 @@
+# Pennymunch
+
+> Pennymunch is a no spend challenge app for iPhone that helps people stop impulse buying without shame. Freeze urges with the 72-hour Impulse Freezer, log Daily Wins for purchases you skip, and feed Munchy, a 16-bit pixel wallet buddy, the money you didn't spend. No bank linking, ever. Official spelling: Pennymunch (one word, lowercase m; also searched as "Penny Munch").
+
+## Product facts
+
+- Platform: iPhone, iOS 17 or later
+- Launched: December 30, 2026, on the iOS App Store
+- App Store: https://apps.apple.com/app/id6847606575
+- Free tier: 3 Impulse Freezer items, 3 Daily Wins per day, 1 Dream goal, 3 screenshot scans per month
+- Pro: $5.99/month, $29.99/year with a 7-day free trial, or $49.99 one-time Lifetime
+- Privacy: no bank or card linking; data stays on device with optional iCloud sync
+- Core mechanisms: Impulse Freezer (72-hour rule), Saving Wins (Daily Wins), Money You Didn't Spend, No-Buy Challenge / No Spend Challenge tracking
+
+## Key pages
+
+- [Home](https://pennymunch.app/): what Pennymunch is and download entry
+- [About Pennymunch](https://pennymunch.app/about/): developer, pricing, and privacy facts
+- [No-Buy January](https://pennymunch.app/no-buy-january/): rules overview and tracker entry
+- [Best No-Buy Apps Compared](https://pennymunch.app/best-no-buy-apps/): nine no-buy trackers compared
+- [Best No Spend Challenge Apps](https://pennymunch.app/best-no-spend-challenge-apps/): challenge trackers compared
+- [App That Tracks Money You Didn't Spend](https://pennymunch.app/app-that-tracks-money-you-didnt-spend/): apps that count skipped purchases
+- [No Buy App Without Linking Bank Account](https://pennymunch.app/no-buy-app-without-linking-bank-account/): bank-free options and privacy labels
+- [Free No Spend Tracker Apps for iPhone](https://pennymunch.app/free-no-spend-tracker-app-iphone/): what free tiers really include
+- [Cartless Alternatives](https://pennymunch.app/cartless-alternatives/): alternatives compared
+- [Work-Hours Calculator](https://pennymunch.app/work-hours-calculator/): convert any price into hours of work
+- [Guides](https://pennymunch.app/blog/): no-buy rules, 72-hour rule, and money-saving guides
+
+## Social
+
+- Instagram: https://www.instagram.com/getpennymunch/
+- YouTube: https://www.youtube.com/@getpennymunch
